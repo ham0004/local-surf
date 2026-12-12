@@ -1,0 +1,474 @@
+{
+  "_about": "Every value chosen during v4, with the date and the work order that chose it. null = not chosen yet. A value is written once; changing it later needs a research-log step that says why.",
+  "tau_b": {
+    "value": 0.2,
+    "chosen_by": "W06",
+    "on": "59 train lectures",
+    "f1": 0.676,
+    "precision": 0.548,
+    "recall": 0.885,
+    "date": "2026-11-21"
+  },
+  "ocr_scale": {
+    "value": 1.0,
+    "chosen_by": "W07",
+    "on": "20 train lectures",
+    "recall": 0.461,
+    "date": "2026-11-21"
+  },
+  "tau_id": {
+    "value": 0.93,
+    "chosen_by": "default (W08 may revise once)",
+    "date": "2026-11-17"
+  },
+  "jaccard_id": {
+    "value": 0.8,
+    "chosen_by": "default (W08 may revise once)",
+    "date": "2026-11-17"
+  },
+  "build_containment": {
+    "value": 0.9,
+    "chosen_by": "default (W08 may revise once)",
+    "date": "2026-11-17"
+  },
+  "r6": {
+    "setting": {
+      "query": "q",
+      "b": 0.75,
+      "fuzzy": false
+    },
+    "dev_scores": {
+      "0.75_False_q": [
+        82.5,
+        78.4
+      ],
+      "0.75_True_q": [
+        81.5,
+        78.0
+      ],
+      "0.4_False_q": [
+        82.3,
+        78.2
+      ],
+      "0.4_True_q": [
+        81.1,
+        77.6
+      ],
+      "0.75_False_qo": [
+        81.3,
+        78.4
+      ],
+      "0.75_True_qo": [
+        82.1,
+        78.8
+      ],
+      "0.4_False_qo": [
+        81.9,
+        78.8
+      ],
+      "0.4_True_qo": [
+        81.7,
+        78.2
+      ],
+      "0.75_False_qo_each": [
+        82.1,
+        79.0
+      ],
+      "0.75_True_qo_each": [
+        81.9,
+        79.0
+      ],
+      "0.4_False_qo_each": [
+        82.1,
+        78.6
+      ],
+      "0.4_True_qo_each": [
+        82.1,
+        78.6
+      ]
+    },
+    "chosen_by": "W10",
+    "on": "dev (514 questions)",
+    "date": "2026-11-21"
+  },
+  "r7": {
+    "setting": {
+      "w": [
+        1,
+        1,
+        1
+      ],
+      "fusion": "zsum"
+    },
+    "dev_scores": {
+      "zsum_1-1-1": [
+        89.7,
+        85.8
+      ],
+      "zsum_1-0.5-1": [
+        87.9,
+        84.0
+      ],
+      "zsum_0.5-1-1": [
+        88.5,
+        84.2
+      ],
+      "zsum_1-1-0.5": [
+        88.5,
+        84.2
+      ],
+      "zsum_1-0-1": [
+        87.0,
+        83.1
+      ],
+      "zsum_0-1-1": [
+        80.0,
+        75.3
+      ],
+      "zsum_1-1-0": [
+        84.8,
+        80.5
+      ],
+      "zsum_2-1-1": [
+        87.7,
+        83.9
+      ],
+      "zsum_1-1-2": [
+        89.7,
+        85.6
+      ],
+      "zsum_0.5-0.5-1": [
+        89.7,
+        85.6
+      ],
+      "zsum_1-2-1": [
+        87.7,
+        83.5
+      ],
+      "rrf_1-1-1": [
+        84.6,
+        80.5
+      ]
+    },
+    "chosen_by": "W10",
+    "on": "dev (514 questions)",
+    "date": "2026-11-21"
+  },
+  "r8": {
+    "setting": {
+      "fields": "both",
+      "query": "qo"
+    },
+    "dev_scores": {
+      "ocr_q": [
+        74.1,
+        70.2
+      ],
+      "ocr_qo": [
+        86.2,
+        82.7
+      ],
+      "speech_q": [
+        59.9,
+        54.5
+      ],
+      "speech_qo": [
+        73.2,
+        67.3
+      ],
+      "both_q": [
+        74.5,
+        70.2
+      ],
+      "both_qo": [
+        87.4,
+        83.7
+      ]
+    },
+    "chosen_by": "W10",
+    "on": "dev (514 questions)",
+    "date": "2026-11-21"
+  },
+  "s6": {
+    "setting": {
+      "w": [
+        1,
+        0.5,
+        1
+      ],
+      "frame": "rep",
+      "picker": "top"
+    },
+    "dev_scores": {
+      "rep_top_1-1-1": [
+        81.1,
+        76.3,
+        84.8
+      ],
+      "rep_top_1-0.5-1": [
+        81.3,
+        76.5,
+        85.4
+      ],
+      "rep_top_0.5-1-1": [
+        81.3,
+        76.5,
+        85.0
+      ],
+      "rep_top_1-1-0.5": [
+        80.5,
+        75.7,
+        84.6
+      ],
+      "rep_top_1-0-1": [
+        80.5,
+        75.7,
+        84.6
+      ],
+      "rep_top_0-1-1": [
+        80.4,
+        75.3,
+        83.9
+      ],
+      "rep_top_1-1-2": [
+        81.1,
+        76.1,
+        85.0
+      ],
+      "rep_top_0.5-0.5-1": [
+        81.1,
+        76.1,
+        85.0
+      ],
+      "own_top_1-1-1": [
+        78.8,
+        72.8,
+        84.8
+      ],
+      "rep_rrf_1-1-1": [
+        81.3,
+        76.5,
+        85.2
+      ],
+      "rep_round_robin_fused-ocr-speech-visual_1-1-1": [
+        80.4,
+        75.7,
+        84.4
+      ],
+      "rep_round_robin_fused-fused-ocr-speech_1-1-1": [
+        80.7,
+        76.1,
+        84.4
+      ]
+    },
+    "chosen_by": "W12",
+    "on": "dev (514 questions)",
+    "date": "2026-11-21"
+  },
+  "s7_uses_head_a": {
+    "value": false,
+    "s7_hit": 89.1,
+    "s7_nh_hit": 89.1,
+    "difference": {
+      "diff": 0.0,
+      "lo": -0.6,
+      "hi": 0.6,
+      "p": 1.0,
+      "n": 514,
+      "lectures": 96
+    },
+    "rule": "S7-nh replaces S7 if within 0.5 points of hit@4 on old dev",
+    "chosen_by": "W13",
+    "date": "2026-11-21"
+  },
+  "s8": {
+    "cv_setting": {
+      "hidden": 64,
+      "features": "no_cues",
+      "select": "top"
+    },
+    "kept": false,
+    "s8_minus_s7_dev2": {
+      "diff": 2.1,
+      "lo": -0.5,
+      "hi": 4.6,
+      "p": 0.1327867213278672,
+      "n": 530,
+      "lectures": 98
+    },
+    "chosen_by": "W19",
+    "date": "2026-11-22",
+    "cv_results": {
+      "all_32_top": [
+        89.6,
+        88.3
+      ],
+      "all_32_greedy_any_rho0.5": [
+        89.5,
+        88.3
+      ],
+      "no_cues_32_top": [
+        90.0,
+        88.3
+      ],
+      "no_cues_32_greedy_any_rho0.5": [
+        89.9,
+        88.3
+      ],
+      "all_64_top": [
+        90.0,
+        88.3
+      ],
+      "all_64_greedy_any_rho0.5": [
+        89.9,
+        88.3
+      ],
+      "no_cues_64_top": [
+        90.4,
+        88.3
+      ],
+      "no_cues_64_greedy_any_rho0.5": [
+        90.3,
+        88.3
+      ]
+    },
+    "calibration": null,
+    "features": [
+      "z_visual",
+      "z_speech",
+      "z_ocr",
+      "z_fuzzy",
+      "visual_raw",
+      "fuzzy_raw",
+      "rank_visual",
+      "rank_speech",
+      "rank_ocr",
+      "agree_os",
+      "agree_ov",
+      "ocr_generic",
+      "state_len_log",
+      "state_slide",
+      "state_words_log",
+      "state_pos",
+      "is_build_last",
+      "to_rep",
+      "same_identity",
+      "pool_n_log",
+      "src_speech",
+      "src_picture",
+      "src_r5",
+      "src_ocr"
+    ],
+    "train_pools": 1637,
+    "final_inner_top1": [
+      0.7982832618025751,
+      0.8197424892703863,
+      0.8068669527896996
+    ],
+    "date_dev2": "2026-11-22"
+  },
+  "prompts_sha256": {
+    "value": "0ca6353375cd6e543d42c2a05a7bccc6f554b15af2afe64ad1d894d318c0bc92",
+    "chosen_by": "W17 (before the first generation call)",
+    "date": "2026-11-21"
+  },
+  "second_answer_model": {
+    "value": null,
+    "licence": null,
+    "chosen_by": "W20",
+    "date": null
+  },
+  "finalist": {
+    "value": null,
+    "chosen_by": "W22",
+    "date": null
+  },
+  "gates": {
+    "G0": {
+      "provisional_old_dev": "R7 89.7 vs S2m 77.0 (+12.6, +8.0..+17.3) and R5 76.1: row 1 (OCR and states are the main lever); R7 state_hit@4 94.4 >= 93: row 3 also applies to these text-fact questions; decide per question type on dev2",
+      "date": "2026-11-21"
+    },
+    "G1": {
+      "cohort": "dev2",
+      "system": "S7-lite (frozen on old dev)",
+      "minus_S2m_hit": {
+        "diff": 8.0,
+        "lo": 3.1,
+        "hi": 12.7,
+        "p": 0.0027997200279972004,
+        "n": 501,
+        "lectures": 98
+      },
+      "threshold": 3.0,
+      "pass": true,
+      "date": "2026-11-22",
+      "report": "reports/v4/upgrade_dev2.md"
+    },
+    "G2": {
+      "cohort": "dev2",
+      "rule": "S8 - S7-lite >= 1.5 points hit@4 with lower bound > 0",
+      "s8_minus_s7lite_all530": {
+        "diff": 2.1,
+        "lo": -0.5,
+        "hi": 4.6,
+        "p": 0.1327867213278672,
+        "n": 530,
+        "lectures": 98
+      },
+      "pass": false,
+      "date": "2026-11-22"
+    },
+    "G3": {
+      "cohort": "dev2",
+      "status": "final",
+      "finalist": "S7-lite (S8 not kept)",
+      "hit_minus_R7": {
+        "diff": 0.4,
+        "lo": -1.4,
+        "hi": 2.2,
+        "p": 0.7667233276672333,
+        "n": 501,
+        "lectures": 98
+      },
+      "state_minus_R7": {
+        "diff": 0.2,
+        "lo": -1.6,
+        "hi": 2.0,
+        "p": 0.9303069693030697,
+        "n": 501,
+        "lectures": 98
+      },
+      "threshold": 1.5,
+      "pass": false,
+      "consequence": "closing rule, DIRECTION section 6: docs/v4/CLOSED.md; R7 is frozen as the upgrade",
+      "date": "2026-11-22"
+    }
+  },
+  "s7_pool": {
+    "value": "lite",
+    "options": {
+      "S7 (S2m pool + R5 + OCR)": 89.1,
+      "S7-nh (S1 picture path + R5 + OCR)": 89.1,
+      "S7-lite (R5 + OCR only)": 88.9
+    },
+    "difference_lite_minus_s7": "-0.2 (-0.6, +0.0)",
+    "rule": "the same 0.5-point rule as S7-nh, applied once more on old dev: the simplest pool within 0.5 points is kept",
+    "chosen_by": "W13",
+    "date": "2026-11-21"
+  },
+  "w20": {
+    "cohort": "dev2",
+    "finalist": "R7 (closing rule)",
+    "rule": "finalist - S2m accuracy lower bound above -1.0",
+    "qwen3vl4b": {
+      "R7_minus_S2m": "+1.4 (-1.6, +4.4)",
+      "pass": false
+    },
+    "qwen3vl2b": {
+      "R7_minus_S2m": "+1.2 (-2.2, +4.6)",
+      "pass": false
+    },
+    "report": "reports/v4/qa_dev2.md",
+    "date": "2026-11-22"
+  }
+}

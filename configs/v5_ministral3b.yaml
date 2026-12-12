@@ -1,0 +1,8 @@
+# Second answer-model family (docs/v5/research_log.md step 11): Ministral-3-3B on the 16 GB GPU, dev2 only.
+inherit: gpu_12gb.yaml
+answerer:
+  backend: hf_vlm
+  model_id: mistralai/Ministral-3-3B-Instruct-2512-BF16
+  revision: ef287ce8b4b5f858eaf679e9d6402265beb8624f
+  dtype: bfloat16
+  frame_max_side: 640

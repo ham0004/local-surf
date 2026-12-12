@@ -1,0 +1,35 @@
+{
+    "n1":  {
+               "value":  {
+                             "keep_original":  true
+                         },
+               "kept":  true,
+               "evidence":  "train2 5-fold CV over lectures, T1-T3 (490 q, 99 lectures): hit@4 82.2 vs B0 80.6, +1.6 (+0.4, +3.0), p=0.026; best on all train2: keep_original=True; 2 settings tried",
+               "date":  "2026-11-26"
+           },
+    "n2":  {
+               "value":  {
+                             "tau":  0.1,
+                             "alpha":  0.0
+                         },
+               "kept":  false,
+               "evidence":  "train2 CV +0.8 (+0.0, +1.8), below the +1.0 keep rule; with N1: +0.8 (-0.8, +2.4); 9 + 18 settings tried",
+               "date":  "2026-11-26"
+           },
+    "m1":  {
+               "value":  {
+                             "lb":  4,
+                             "la":  8,
+                             "beta":  null
+                         },
+               "kept":  false,
+               "evidence":  "on top of N1, train2 CV: M1a lagged window -0.8 (-1.8, +0.0), 16 settings; M1b content-weighted lines -1.0 (-2.9, +0.8), 3 settings",
+               "date":  "2026-11-26"
+           },
+    "m2":  {
+               "value":  "own",
+               "kept":  false,
+               "evidence":  "on top of N1, train2 CV +0.0: the final-build frame changed no hit (2 settings)",
+               "date":  "2026-11-26"
+           }
+}

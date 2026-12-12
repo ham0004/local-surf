@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>W21 evidence review</title>
+<style>
+*{box-sizing:border-box}body{font:1rem/1.55 system-ui,sans-serif;color:#182737;background:#faf9f6;margin:2rem auto;padding:0 1rem;max-width:min(120rem,98vw)}#question,#options,fieldset,#transcript{max-width:60rem}#sheets img{width:100%;margin-bottom:.5rem}
+h1,h2{line-height:1.2}fieldset{margin:1rem 0;border:1px solid #9aa8ad;border-radius:.4rem;padding:1rem}legend{font-weight:bold}
+input,select,button,textarea{font:inherit;padding:.4rem}textarea{width:100%}button{cursor:pointer}label{display:block;margin:.35rem 0}
+img{max-width:100%;height:auto}nav{display:flex;gap:.6rem;flex-wrap:wrap}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #176caf}
+#status{min-height:1.5em}#progress{font-weight:bold}
+</style></head><body>
+<h1>W21 evidence review</h1>
+<label>Reviewer pseudonym <select id="who"><option value="">Choose…</option><option>H1</option><option>H2</option><option>H3</option></select></label>
+<p id="status" role="status"></p>
+<main hidden><p id="progress"></p><h2 id="question" tabindex="-1"></h2><ol id="options" type="A"></ol><div id="sheets"></div>
+<fieldset id="visual"><legend>Picture assessment</legend>
+<label for="states">States where the needed information is legible</label><input id="states" placeholder="3, 7" aria-describedby="range"><small id="range"></small>
+<label><input id="none" type="checkbox"> None legible</label>
+<label>More than one state needed? <select id="multi"><option value="">Choose…</option><option>yes</option><option>no</option></select></label>
+<label>Does the question point to one specific slide (not something on screen all the time, such as the speaker's camera or a logo)? <select id="one"><option value="">Choose…</option><option>yes</option><option>no</option></select></label>
+<label>Key correct and exactly one option right? <select id="key"><option value="">Choose…</option><option>yes</option><option>no</option><option>unsure</option></select></label>
+<label>Optional note <textarea id="note" rows="2"></textarea></label>
+<button id="save">Save picture assessment</button></fieldset>
+<button id="show" hidden>Show transcript excerpt</button>
+<section id="transcript" hidden><h2>Transcript excerpt</h2><div id="lines"></div>
+<label>Answerable from this text alone, without the picture? <select id="alone"><option value="">Choose…</option><option>yes</option><option>no</option></select></label></section>
+<p>Opening the transcript locks your picture assessment for this question.</p>
+<nav aria-label="Review controls"><button id="prev">Previous</button><button id="next">Next</button><button id="download">Export answers</button></nav></main>
+<script src="packets.js"></script><script>
+"use strict";
+const el = id => document.getElementById(id);
+const packets = window.PACKETS;
+const sessions = new Map();
+let session, reviewer;
+const packet = () => packets[session.index];
+const answer = () => session.answers[packet().pid];
+const draft = () => session.drafts[packet().pid];
+const now = () => new Date().toISOString();
+const storageKey = () => "w21-v2-" + reviewer;
+function persist(message = "") {
+  try {
+    localStorage.setItem(storageKey(), JSON.stringify(session));
+    el("status").textContent = message;
+  } catch {
+    el("status").textContent = "Browser storage unavailable. Keep this tab open and export before closing.";
+  }
+}
+function add(parent, tag, value) {
+  const node = document.createElement(tag);
+  node.textContent = value;
+  parent.append(node);
+  return node;
+}
+function progress() {
+  const done = Object.values(session.answers).filter(a => a.text_only_saved_at).length;
+  el("progress").textContent = packet().pid + " · " + (session.index + 1) + " of " + packets.length + " · " + done + " completed";
+}
+function render() {
+  const p = packet(), a = answer(), d = draft(), revealed = !!session.opened[p.pid];
+  progress();
+  el("question").textContent = p.question;
+  el("options").replaceChildren();
+  p.options.forEach((o,i) => {
+    const li = add(el("options"), "li", o);
+    if (i === p.key_index) add(li, "strong", " (key)");
+  });
+  el("sheets").replaceChildren();
+  p.sheets.forEach((path,i) => {
+    const link = add(el("sheets"), "a", "");
+    link.href = path; link.target = "_blank"; link.rel = "noopener";
+    const img = add(link, "img", "");
+    img.src = path; img.alt = p.lecture + " contact sheet " + (i+1) + ", open full size";
+  });
+  el("range").textContent = " (1–" + p.states.length + ")";
+  el("states").value = d?.states ?? a?.legible_states.join(", ") ?? "";
+  el("none").checked = d?.none ?? a?.none_legible ?? false;
+  el("states").disabled = el("none").checked;
+  el("multi").value = d?.multi ?? a?.multi_state ?? "";
+  el("one").value = d?.one ?? a?.one_slide ?? "";
+  el("key").value = d?.key ?? a?.key_ok ?? "";
+  el("note").value = d?.note ?? a?.note ?? "";
+  el("visual").disabled = revealed;
+  el("visual").hidden = revealed;
+  el("sheets").hidden = revealed;
+  el("show").hidden = !a || !!d || revealed;
+  el("transcript").hidden = !revealed;
+  el("lines").replaceChildren();
+  if (revealed) {
+    p.transcript_excerpt.forEach(([start,end,line]) => add(el("lines"), "p", start + "–" + end + " s · " + line));
+    if (!p.transcript_excerpt.length) add(el("lines"), "p", "No excerpt available.");
+  }
+  el("alone").value = a?.text_only ?? "";
+  el("prev").disabled = session.index === 0;
+  el("next").disabled = session.index === packets.length - 1;
+}
+el("who").onchange = () => {
+  reviewer = el("who").value;
+  document.querySelector("main").hidden = !reviewer;
+  el("status").textContent = "";
+  if (!reviewer) return;
+  session = sessions.get(reviewer);
+  if (!session) {
+    try { session = JSON.parse(localStorage.getItem(storageKey())); }
+    catch { el("status").textContent = "Unable to load saved answers. Keep this tab open and export before closing."; }
+    session ??= {index:0, answers:{}, drafts:{}, opened:{}};
+    sessions.set(reviewer, session);
+  }
+  render();
+};
+el("visual").oninput = () => {
+  el("states").disabled = el("none").checked;
+  session.drafts[packet().pid] = {states:el("states").value, none:el("none").checked,
+    multi:el("multi").value, one:el("one").value, key:el("key").value, note:el("note").value, saved_at:now()};
+  el("show").hidden = true;
+  persist("Draft saved. Save the picture assessment when ready.");
+};
+el("save").onclick = () => {
+  const none = el("none").checked, raw = el("states").value.trim();
+  const states = none ? [] : [...new Set(raw.split(",").map(s => Number(s.trim())))];
+  if (!none && (!/^\d+(\s*,\s*\d+)*$/.test(raw) || states.some(k => !packet().states.some(s => s.k === k)))) {
+    el("status").textContent = "Enter valid state numbers separated by commas, or choose None legible.";
+    el("states").focus(); return;
+  }
+  const missing = ["multi", "one", "key"].find(id => !el(id).value);
+  if (missing) {
+    el("status").textContent = "Choose an answer for all three picture questions.";
+    el(missing).focus(); return;
+  }
+  session.answers[packet().pid] = {legible_states:states, none_legible:none, multi_state:el("multi").value, one_slide:el("one").value,
+    key_ok:el("key").value, note:el("note").value, text_only:null, saved_at:now(), text_only_saved_at:null};
+  delete session.drafts[packet().pid];
+  persist("Picture assessment saved."); render(); el("show").focus();
+};
+el("show").onclick = () => {
+  session.opened[packet().pid] = now(); persist(); render(); el("alone").focus();
+};
+el("alone").onchange = () => {
+  answer().text_only = el("alone").value || null;
+  answer().text_only_saved_at = answer().text_only ? now() : null;
+  persist("Transcript response saved."); progress();
+};
+function move(step) {
+  session.index += step; persist(); render(); el("question").focus();
+}
+el("prev").onclick = () => move(-1);
+el("next").onclick = () => move(1);
+el("download").onclick = () => {
+  const data = {pseudonym:reviewer, exported_at:now(), form_version:2, answers:session.answers};
+  const url = URL.createObjectURL(new Blob([JSON.stringify(data,null,2)], {type:"application/json"}));
+  const link = document.createElement("a"); link.href = url; link.download = "w21_answers_" + reviewer + ".json";
+  link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+};
+</script></body></html>

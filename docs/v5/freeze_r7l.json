@@ -1,0 +1,32 @@
+{
+ "system": "R7-L",
+ "date": "2026-12-07",
+ "definition": "R7 with four learned weights on z(BM25 OCR), z(speech), z(picture), z(dense bge-small OCR text); top four distinct slides",
+ "weights_full_precision": [
+  0.573374330997467,
+  0.6621730327606201,
+  1.1095364093780518,
+  0.3734039068222046
+ ],
+ "fitted_on": "train2 only, lam 0.1, 300 Adam steps (scripts/v5_learnw.py final)",
+ "dense_encoder": {
+  "model": "BAAI/bge-small-en-v1.5",
+  "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "note": "states with empty OCR get -1.0 before z"
+ },
+ "commit": "5d6a65b65ccf9fdce847bcb67b7fdff353119ec7",
+ "sha256": {
+  "scripts/v5_learnw.py": "1905f0343b43ac73b1ae6ffed9ad88166688ec4b72572e6bab751ed49d1ef232",
+  "src/videoqa/v4/signals.py": "e28e940929d56828f8d56b4df15beee15fec9d1293f5c8534718466fdf3009a8",
+  "src/videoqa/v4/statedocs.py": "a0b2fea63625e95359b4544e86db17c270cbd51a0aa95d60d4c2a503a7fbb05b",
+  "src/videoqa/v4/baselines.py": "d1ad5b0d101f4ea7c73e8ebdb936cf9a8a5eac1d9e408d06b54117380417f9f7",
+  "src/videoqa/v4/labels.py": "8512b8c80453b71873212bd98866d0b7a9f7277d4a6a5088e90c8d6ffbc11ae5",
+  "src/videoqa/v4/textenc.py": "413ae1d1f6bf35e58f0ef12e9cfc09099a852e8674975368071057c7ad3399a4",
+  "src/videoqa/v4/states.py": "a480964af8174fc77e666df9ad2c4c36989c8782774ef15fc6e0de1d3005bdb9",
+  "src/videoqa/v4/ocr_cache.py": "d9c440170c31a093da0acdec18058e123fc62b78861e92709285c999d5409b02",
+  "scripts/m3av_vsi.py": "991e0c32f53d0d8414f46134fe72cba4525d49811b3e1b369e3c7c64a917b71c",
+  "docs/v4/settings.json": "af1737cc470ad7e00ab04631c9515855a4ead939c022feab68da921eae84b87e",
+  "data/m3av2/cohorts.json": "03c5926542e4e54262aaf66194737fa66f71bf867d9b3b37cf9a843a54d28b8e"
+ },
+ "history": "added after v5 was closed (2026-11-30) at the owner's request; rules fixed before each run (v5 log steps 18-22); dev2 inspected before"
+}

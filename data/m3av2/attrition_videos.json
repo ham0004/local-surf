@@ -1,0 +1,6280 @@
+{
+ "CHI-011FF": {
+  "bytes": 1990462,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.9
+ },
+ "CHI-02908": {
+  "bytes": 2798690,
+  "date": "2026-11-21",
+  "duration_s": 298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.0
+ },
+ "CHI-02EA8": {
+  "date": "2026-11-21",
+  "error": "ERROR: The downloaded file is empty",
+  "ok": false
+ },
+ "CHI-034F3": {
+  "bytes": 2223906,
+  "date": "2026-11-21",
+  "duration_s": 324,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.8
+ },
+ "CHI-037FF": {
+  "bytes": 2441681,
+  "date": "2026-11-21",
+  "duration_s": 318,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.2
+ },
+ "CHI-03E0E": {
+  "bytes": 2812444,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.2
+ },
+ "CHI-04664": {
+  "bytes": 1670735,
+  "date": "2026-11-21",
+  "duration_s": 251,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.8
+ },
+ "CHI-04850": {
+  "bytes": 3607801,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.8
+ },
+ "CHI-04D49": {
+  "bytes": 1897035,
+  "date": "2026-11-21",
+  "duration_s": 312,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.4
+ },
+ "CHI-04E46": {
+  "bytes": 2287857,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.8
+ },
+ "CHI-04E8F": {
+  "bytes": 3045174,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.9
+ },
+ "CHI-05226": {
+  "bytes": 2948927,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.0
+ },
+ "CHI-05790": {
+  "bytes": 4368108,
+  "date": "2026-11-21",
+  "duration_s": 298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 19.2
+ },
+ "CHI-05B75": {
+  "bytes": 2413128,
+  "date": "2026-11-21",
+  "duration_s": 298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.2
+ },
+ "CHI-065DB": {
+  "bytes": 2632533,
+  "date": "2026-11-21",
+  "duration_s": 310,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.8
+ },
+ "CHI-06BAD": {
+  "bytes": 2591876,
+  "date": "2026-11-21",
+  "duration_s": 294,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 26.3
+ },
+ "CHI-06F5A": {
+  "bytes": 2148241,
+  "date": "2026-11-21",
+  "duration_s": 288,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.5
+ },
+ "CHI-0755F": {
+  "bytes": 4191883,
+  "date": "2026-11-21",
+  "duration_s": 295,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.1
+ },
+ "CHI-07C31": {
+  "bytes": 1466353,
+  "date": "2026-11-21",
+  "duration_s": 293,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.8
+ },
+ "CHI-07FCB": {
+  "bytes": 1610902,
+  "date": "2026-11-21",
+  "duration_s": 284,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.2
+ },
+ "CHI-08184": {
+  "bytes": 4122265,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.8
+ },
+ "CHI-08671": {
+  "bytes": 1707740,
+  "date": "2026-11-21",
+  "duration_s": 259,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.2
+ },
+ "CHI-08FC4": {
+  "bytes": 2102660,
+  "date": "2026-11-21",
+  "duration_s": 291,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.4
+ },
+ "CHI-09BEE": {
+  "bytes": 1257785,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.9
+ },
+ "CHI-0A6E7": {
+  "bytes": 1949977,
+  "date": "2026-11-21",
+  "duration_s": 298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.6
+ },
+ "CHI-0A902": {
+  "bytes": 2375996,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.0
+ },
+ "CHI-0A9AD": {
+  "bytes": 5850288,
+  "date": "2026-11-21",
+  "duration_s": 296,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.1
+ },
+ "CHI-0D619": {
+  "bytes": 1871796,
+  "date": "2026-11-21",
+  "duration_s": 308,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.4
+ },
+ "CHI-0DFF6": {
+  "bytes": 3293865,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.2
+ },
+ "CHI-0E5F7": {
+  "bytes": 3069777,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.5
+ },
+ "CHI-0F793": {
+  "bytes": 8399427,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 19.7
+ },
+ "CHI-1137B": {
+  "bytes": 2703073,
+  "date": "2026-11-21",
+  "duration_s": 308,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.5
+ },
+ "CHI-123BF": {
+  "bytes": 1763816,
+  "date": "2026-11-21",
+  "duration_s": 325,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.9
+ },
+ "CHI-12C97": {
+  "bytes": 3440925,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.5
+ },
+ "CHI-12FCC": {
+  "bytes": 4478136,
+  "date": "2026-11-21",
+  "duration_s": 301,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.9
+ },
+ "CHI-140C0": {
+  "bytes": 2658721,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.6
+ },
+ "CHI-146D3": {
+  "bytes": 4753601,
+  "date": "2026-11-21",
+  "duration_s": 316,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.5
+ },
+ "CHI-14B6F": {
+  "bytes": 3149469,
+  "date": "2026-11-21",
+  "duration_s": 297,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.2
+ },
+ "CHI-14BC1": {
+  "bytes": 4181065,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.7
+ },
+ "CHI-15C84": {
+  "bytes": 3006498,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.7
+ },
+ "CHI-169BB": {
+  "bytes": 1883170,
+  "date": "2026-11-21",
+  "duration_s": 308,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.1
+ },
+ "CHI-1809F": {
+  "bytes": 1802068,
+  "date": "2026-11-21",
+  "duration_s": 252,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.9
+ },
+ "CHI-18CBF": {
+  "bytes": 2314782,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.0
+ },
+ "CHI-1902D": {
+  "bytes": 1664218,
+  "date": "2026-11-21",
+  "duration_s": 287,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.6
+ },
+ "CHI-19C60": {
+  "bytes": 2178528,
+  "date": "2026-11-21",
+  "duration_s": 298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.0
+ },
+ "CHI-19C87": {
+  "bytes": 2544264,
+  "date": "2026-11-21",
+  "duration_s": 296,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.7
+ },
+ "CHI-19E94": {
+  "bytes": 1844118,
+  "date": "2026-11-21",
+  "duration_s": 292,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.9
+ },
+ "CHI-19FE3": {
+  "bytes": 2433968,
+  "date": "2026-11-21",
+  "duration_s": 294,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.5
+ },
+ "CHI-1A219": {
+  "bytes": 2090883,
+  "date": "2026-11-21",
+  "duration_s": 295,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.4
+ },
+ "CHI-1CDD0": {
+  "bytes": 2373193,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.4
+ },
+ "CHI-1D316": {
+  "bytes": 2467471,
+  "date": "2026-11-21",
+  "duration_s": 286,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.3
+ },
+ "CHI-1D792": {
+  "bytes": 1952709,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.4
+ },
+ "CHI-1D90C": {
+  "bytes": 1923407,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.9
+ },
+ "CHI-1DEC1": {
+  "bytes": 1831123,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.6
+ },
+ "CHI-1F475": {
+  "bytes": 3309502,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.2
+ },
+ "CHI-1FBDD": {
+  "bytes": 1985535,
+  "date": "2026-11-21",
+  "duration_s": 317,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.2
+ },
+ "CHI-200EC": {
+  "bytes": 1895182,
+  "date": "2026-11-21",
+  "duration_s": 317,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.4
+ },
+ "CHI-208C6": {
+  "bytes": 6404959,
+  "date": "2026-11-21",
+  "duration_s": 281,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.3
+ },
+ "CHI-24425": {
+  "bytes": 2073202,
+  "date": "2026-11-21",
+  "duration_s": 295,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.8
+ },
+ "CHI-24886": {
+  "bytes": 3428734,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.3
+ },
+ "CHI-24CFE": {
+  "bytes": 1448198,
+  "date": "2026-11-21",
+  "duration_s": 276,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.2
+ },
+ "CHI-24F31": {
+  "bytes": 5468038,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.0
+ },
+ "CHI-25E87": {
+  "bytes": 3655233,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.2
+ },
+ "CHI-26AF6": {
+  "bytes": 2572932,
+  "date": "2026-11-21",
+  "duration_s": 331,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 18.8
+ },
+ "CHI-26CA3": {
+  "bytes": 1906045,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.2
+ },
+ "CHI-274B8": {
+  "bytes": 3185354,
+  "date": "2026-11-21",
+  "duration_s": 321,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.8
+ },
+ "CHI-28585": {
+  "bytes": 7831316,
+  "date": "2026-11-21",
+  "duration_s": 297,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.9
+ },
+ "CHI-2893B": {
+  "bytes": 2232688,
+  "date": "2026-11-21",
+  "duration_s": 316,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.7
+ },
+ "CHI-28EDE": {
+  "bytes": 1977984,
+  "date": "2026-11-21",
+  "duration_s": 286,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.3
+ },
+ "CHI-290F9": {
+  "bytes": 3669382,
+  "date": "2026-11-21",
+  "duration_s": 295,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.6
+ },
+ "CHI-294FC": {
+  "bytes": 2039859,
+  "date": "2026-11-21",
+  "duration_s": 301,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.2
+ },
+ "CHI-2982C": {
+  "bytes": 2838591,
+  "date": "2026-11-21",
+  "duration_s": 293,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.4
+ },
+ "CHI-299D7": {
+  "bytes": 1999308,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.8
+ },
+ "CHI-29FE5": {
+  "bytes": 4902542,
+  "date": "2026-11-21",
+  "duration_s": 297,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.6
+ },
+ "CHI-2B1B7": {
+  "bytes": 2088906,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.5
+ },
+ "CHI-2B26B": {
+  "bytes": 1846788,
+  "date": "2026-11-21",
+  "duration_s": 324,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.4
+ },
+ "CHI-2BA12": {
+  "bytes": 2265005,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 23.9
+ },
+ "CHI-2C8CF": {
+  "bytes": 1842230,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.8
+ },
+ "CHI-2C9B1": {
+  "bytes": 2189707,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.2
+ },
+ "CHI-2ED05": {
+  "bytes": 2852508,
+  "date": "2026-11-21",
+  "duration_s": 325,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.4
+ },
+ "CHI-2F1D8": {
+  "bytes": 1430560,
+  "date": "2026-11-21",
+  "duration_s": 294,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.7
+ },
+ "CHI-30114": {
+  "bytes": 2226867,
+  "date": "2026-11-21",
+  "duration_s": 313,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.4
+ },
+ "CHI-315C8": {
+  "bytes": 1317925,
+  "date": "2026-11-21",
+  "duration_s": 282,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.9
+ },
+ "CHI-318AC": {
+  "bytes": 3533299,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.1
+ },
+ "CHI-319AF": {
+  "bytes": 2139172,
+  "date": "2026-11-21",
+  "duration_s": 301,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.0
+ },
+ "CHI-31B5A": {
+  "bytes": 2936328,
+  "date": "2026-11-21",
+  "duration_s": 298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.3
+ },
+ "CHI-31EC4": {
+  "bytes": 2256799,
+  "date": "2026-11-21",
+  "duration_s": 308,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.6
+ },
+ "CHI-33367": {
+  "bytes": 1818505,
+  "date": "2026-11-21",
+  "duration_s": 316,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.7
+ },
+ "CHI-33DCE": {
+  "bytes": 2549275,
+  "date": "2026-11-21",
+  "duration_s": 310,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.4
+ },
+ "CHI-3491C": {
+  "bytes": 1662969,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.4
+ },
+ "CHI-34CBD": {
+  "bytes": 4369435,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.9
+ },
+ "CHI-35ADA": {
+  "bytes": 1933035,
+  "date": "2026-11-21",
+  "duration_s": 309,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.0
+ },
+ "CHI-35C17": {
+  "bytes": 1907437,
+  "date": "2026-11-21",
+  "duration_s": 286,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.0
+ },
+ "CHI-372F8": {
+  "bytes": 2100308,
+  "date": "2026-11-21",
+  "duration_s": 300,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.0
+ },
+ "CHI-37C20": {
+  "bytes": 2498778,
+  "date": "2026-11-21",
+  "duration_s": 299,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.3
+ },
+ "CHI-38412": {
+  "bytes": 3333373,
+  "date": "2026-11-21",
+  "duration_s": 290,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.7
+ },
+ "CHI-38865": {
+  "bytes": 3287144,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.0
+ },
+ "CHI-38EAC": {
+  "bytes": 2821170,
+  "date": "2026-11-21",
+  "duration_s": 290,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.2
+ },
+ "CHI-39DDA": {
+  "bytes": 7415186,
+  "date": "2026-11-21",
+  "duration_s": 308,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.0
+ },
+ "CHI-3A30E": {
+  "bytes": 2207078,
+  "date": "2026-11-21",
+  "duration_s": 313,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.8
+ },
+ "CHI-3AA26": {
+  "bytes": 2147193,
+  "date": "2026-11-21",
+  "duration_s": 300,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.2
+ },
+ "CHI-3B379": {
+  "bytes": 2186566,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.9
+ },
+ "CHI-3BA0D": {
+  "bytes": 2101249,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.1
+ },
+ "CHI-3BF4D": {
+  "bytes": 3357803,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.1
+ },
+ "CHI-3C616": {
+  "bytes": 1774959,
+  "date": "2026-11-21",
+  "duration_s": 280,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.2
+ },
+ "CHI-3CD9A": {
+  "bytes": 1295834,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.9
+ },
+ "CHI-3D143": {
+  "bytes": 2046796,
+  "date": "2026-11-21",
+  "duration_s": 300,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.8
+ },
+ "CHI-3DEE7": {
+  "bytes": 2360139,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.6
+ },
+ "CHI-3F33E": {
+  "bytes": 3148082,
+  "date": "2026-11-21",
+  "duration_s": 249,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.5
+ },
+ "CHI-402FD": {
+  "bytes": 2116511,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.5
+ },
+ "CHI-406D2": {
+  "bytes": 3379998,
+  "date": "2026-11-21",
+  "duration_s": 297,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.7
+ },
+ "CHI-4145D": {
+  "bytes": 1790729,
+  "date": "2026-11-21",
+  "duration_s": 315,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.6
+ },
+ "CHI-422DC": {
+  "bytes": 1651585,
+  "date": "2026-11-21",
+  "duration_s": 289,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.8
+ },
+ "CHI-43E31": {
+  "bytes": 5965754,
+  "date": "2026-11-21",
+  "duration_s": 308,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.2
+ },
+ "CHI-446DD": {
+  "bytes": 1605837,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.1
+ },
+ "CHI-44814": {
+  "bytes": 2246227,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.2
+ },
+ "CHI-44917": {
+  "bytes": 5505942,
+  "date": "2026-11-21",
+  "duration_s": 258,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.0
+ },
+ "CHI-44A4A": {
+  "bytes": 3180455,
+  "date": "2026-11-21",
+  "duration_s": 299,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.4
+ },
+ "CHI-451BE": {
+  "bytes": 5926430,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.3
+ },
+ "CHI-456EA": {
+  "bytes": 4815614,
+  "date": "2026-11-21",
+  "duration_s": 275,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.0
+ },
+ "CHI-4674C": {
+  "bytes": 1720653,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.0
+ },
+ "CHI-46936": {
+  "bytes": 1908255,
+  "date": "2026-11-21",
+  "duration_s": 293,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.6
+ },
+ "CHI-46BD8": {
+  "bytes": 1590778,
+  "date": "2026-11-21",
+  "duration_s": 321,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.5
+ },
+ "CHI-46C55": {
+  "bytes": 5241994,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 16.3
+ },
+ "CHI-46F89": {
+  "bytes": 2189098,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.5
+ },
+ "CHI-473DF": {
+  "bytes": 2865993,
+  "date": "2026-11-21",
+  "duration_s": 313,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.5
+ },
+ "CHI-475D1": {
+  "bytes": 4913980,
+  "date": "2026-11-21",
+  "duration_s": 318,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.1
+ },
+ "CHI-4854E": {
+  "bytes": 1820369,
+  "date": "2026-11-21",
+  "duration_s": 308,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.8
+ },
+ "CHI-48CAC": {
+  "bytes": 2612711,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.0
+ },
+ "CHI-49217": {
+  "bytes": 2458705,
+  "date": "2026-11-21",
+  "duration_s": 299,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.6
+ },
+ "CHI-4A33B": {
+  "bytes": 3016260,
+  "date": "2026-11-21",
+  "duration_s": 307,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.4
+ },
+ "CHI-4B446": {
+  "bytes": 1798760,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.6
+ },
+ "CHI-4D28D": {
+  "bytes": 1304873,
+  "date": "2026-11-21",
+  "duration_s": 278,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.3
+ },
+ "CHI-4D95A": {
+  "bytes": 2107291,
+  "date": "2026-11-21",
+  "duration_s": 345,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.8
+ },
+ "CHI-4E173": {
+  "bytes": 2948436,
+  "date": "2026-11-21",
+  "duration_s": 301,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.5
+ },
+ "CHI-4EA91": {
+  "bytes": 3465968,
+  "date": "2026-11-21",
+  "duration_s": 290,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.1
+ },
+ "CHI-4F1D2": {
+  "bytes": 1996619,
+  "date": "2026-11-21",
+  "duration_s": 280,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.0
+ },
+ "CHI-508C6": {
+  "bytes": 1597120,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.8
+ },
+ "CHI-50F4F": {
+  "bytes": 2303885,
+  "date": "2026-11-21",
+  "duration_s": 290,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.9
+ },
+ "CHI-533B3": {
+  "bytes": 892061,
+  "date": "2026-11-21",
+  "duration_s": 291,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.8
+ },
+ "CHI-539C4": {
+  "bytes": 2386157,
+  "date": "2026-11-21",
+  "duration_s": 295,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.7
+ },
+ "CHI-539F7": {
+  "bytes": 5519306,
+  "date": "2026-11-21",
+  "duration_s": 291,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 16.2
+ },
+ "CHI-53F58": {
+  "bytes": 2422450,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.2
+ },
+ "CHI-53FC7": {
+  "bytes": 1668489,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.5
+ },
+ "CHI-54703": {
+  "bytes": 2790209,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.8
+ },
+ "CHI-54EAD": {
+  "bytes": 1652676,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.6
+ },
+ "CHI-55474": {
+  "bytes": 2913918,
+  "date": "2026-11-21",
+  "duration_s": 272,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.8
+ },
+ "CHI-55D79": {
+  "bytes": 2090484,
+  "date": "2026-11-21",
+  "duration_s": 301,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.6
+ },
+ "CHI-568E8": {
+  "bytes": 1966902,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.5
+ },
+ "CHI-57294": {
+  "bytes": 2371173,
+  "date": "2026-11-21",
+  "duration_s": 306,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.5
+ },
+ "CHI-586EB": {
+  "bytes": 1683566,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.6
+ },
+ "CHI-5AB62": {
+  "bytes": 4186711,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.9
+ },
+ "CHI-5B402": {
+  "bytes": 3142702,
+  "date": "2026-11-21",
+  "duration_s": 293,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.8
+ },
+ "CHI-5C0B8": {
+  "bytes": 2213923,
+  "date": "2026-11-21",
+  "duration_s": 272,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.8
+ },
+ "CHI-5C60B": {
+  "bytes": 3491429,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.0
+ },
+ "CHI-5D8FC": {
+  "bytes": 4653240,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.5
+ },
+ "CHI-5D956": {
+  "bytes": 4829459,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.7
+ },
+ "CHI-5E52A": {
+  "bytes": 3425046,
+  "date": "2026-11-21",
+  "duration_s": 318,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.7
+ },
+ "CHI-5EF3F": {
+  "bytes": 1233174,
+  "date": "2026-11-21",
+  "duration_s": 280,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.4
+ },
+ "CHI-5F2D6": {
+  "bytes": 3114376,
+  "date": "2026-11-21",
+  "duration_s": 287,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.0
+ },
+ "CHI-621F0": {
+  "bytes": 2476868,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.9
+ },
+ "CHI-63A42": {
+  "bytes": 3591066,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.3
+ },
+ "CHI-645F5": {
+  "bytes": 1656569,
+  "date": "2026-11-21",
+  "duration_s": 288,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.3
+ },
+ "CHI-6461F": {
+  "bytes": 2101929,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.6
+ },
+ "CHI-647A8": {
+  "bytes": 2275677,
+  "date": "2026-11-21",
+  "duration_s": 297,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.1
+ },
+ "CHI-64A17": {
+  "bytes": 2027875,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.1
+ },
+ "CHI-64DE5": {
+  "bytes": 1918980,
+  "date": "2026-11-21",
+  "duration_s": 289,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.2
+ },
+ "CHI-650BE": {
+  "bytes": 1835993,
+  "date": "2026-11-21",
+  "duration_s": 263,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.9
+ },
+ "CHI-655AB": {
+  "bytes": 2945271,
+  "date": "2026-11-21",
+  "duration_s": 276,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.1
+ },
+ "CHI-65A13": {
+  "bytes": 4652671,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.9
+ },
+ "CHI-65CD9": {
+  "bytes": 1815015,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 22.1
+ },
+ "CHI-66FAD": {
+  "bytes": 2501694,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.3
+ },
+ "CHI-676D0": {
+  "bytes": 1882344,
+  "date": "2026-11-21",
+  "duration_s": 322,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.7
+ },
+ "CHI-688A8": {
+  "bytes": 2036311,
+  "date": "2026-11-21",
+  "duration_s": 315,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.6
+ },
+ "CHI-69DA4": {
+  "bytes": 2461137,
+  "date": "2026-11-21",
+  "duration_s": 292,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.8
+ },
+ "CHI-6A48B": {
+  "bytes": 2692456,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.1
+ },
+ "CHI-6B2C9": {
+  "bytes": 1919084,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.4
+ },
+ "CHI-6B80D": {
+  "bytes": 1400070,
+  "date": "2026-11-21",
+  "duration_s": 267,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.7
+ },
+ "CHI-6C1EC": {
+  "bytes": 3407637,
+  "date": "2026-11-21",
+  "duration_s": 297,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.9
+ },
+ "CHI-6D488": {
+  "bytes": 2039674,
+  "date": "2026-11-21",
+  "duration_s": 272,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.1
+ },
+ "CHI-6FB47": {
+  "bytes": 3619561,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.6
+ },
+ "CHI-6FEA6": {
+  "bytes": 3312691,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.7
+ },
+ "CHI-705F4": {
+  "bytes": 2429406,
+  "date": "2026-11-21",
+  "duration_s": 314,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.0
+ },
+ "CHI-712E9": {
+  "bytes": 1603152,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.7
+ },
+ "CHI-724A2": {
+  "bytes": 1941664,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.1
+ },
+ "CHI-72511": {
+  "bytes": 3227197,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.4
+ },
+ "CHI-73CD1": {
+  "bytes": 8161192,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "134",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.7
+ },
+ "CHI-74356": {
+  "bytes": 2150362,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.6
+ },
+ "CHI-747D5": {
+  "bytes": 3502293,
+  "date": "2026-11-21",
+  "duration_s": 292,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.9
+ },
+ "CHI-75C6C": {
+  "bytes": 3038668,
+  "date": "2026-11-21",
+  "duration_s": 312,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.4
+ },
+ "CHI-76083": {
+  "bytes": 4359690,
+  "date": "2026-11-21",
+  "duration_s": 301,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.6
+ },
+ "CHI-76507": {
+  "bytes": 1870804,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.0
+ },
+ "CHI-767F0": {
+  "bytes": 7316248,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "134",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.6
+ },
+ "CHI-77CFF": {
+  "bytes": 2932775,
+  "date": "2026-11-21",
+  "duration_s": 308,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.6
+ },
+ "CHI-77EDC": {
+  "bytes": 3123454,
+  "date": "2026-11-21",
+  "duration_s": 324,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.0
+ },
+ "CHI-78575": {
+  "bytes": 3663660,
+  "date": "2026-11-21",
+  "duration_s": 256,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.7
+ },
+ "CHI-79055": {
+  "bytes": 1275423,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.0
+ },
+ "CHI-79CB4": {
+  "bytes": 1301187,
+  "date": "2026-11-21",
+  "duration_s": 299,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.5
+ },
+ "CHI-7AAC2": {
+  "bytes": 2911268,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.0
+ },
+ "CHI-7B0F3": {
+  "bytes": 1504087,
+  "date": "2026-11-21",
+  "duration_s": 275,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.6
+ },
+ "CHI-7B1BD": {
+  "bytes": 3394554,
+  "date": "2026-11-21",
+  "duration_s": 306,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.2
+ },
+ "CHI-7B6DD": {
+  "bytes": 1510288,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.2
+ },
+ "CHI-7CAFD": {
+  "bytes": 3081187,
+  "date": "2026-11-21",
+  "duration_s": 316,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.0
+ },
+ "CHI-7F5A2": {
+  "bytes": 1848582,
+  "date": "2026-11-21",
+  "duration_s": 284,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.1
+ },
+ "CHI-80838": {
+  "bytes": 2425280,
+  "date": "2026-11-21",
+  "duration_s": 298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.2
+ },
+ "CHI-8138E": {
+  "bytes": 2876968,
+  "date": "2026-11-21",
+  "duration_s": 317,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.1
+ },
+ "CHI-817AA": {
+  "bytes": 1743618,
+  "date": "2026-11-21",
+  "duration_s": 190,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.0
+ },
+ "CHI-819ED": {
+  "bytes": 1357417,
+  "date": "2026-11-21",
+  "duration_s": 289,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.8
+ },
+ "CHI-81B51": {
+  "bytes": 2217454,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.5
+ },
+ "CHI-84274": {
+  "bytes": 2906082,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.6
+ },
+ "CHI-85703": {
+  "bytes": 1212798,
+  "date": "2026-11-21",
+  "duration_s": 295,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.7
+ },
+ "CHI-85783": {
+  "bytes": 4163420,
+  "date": "2026-11-21",
+  "duration_s": 297,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.8
+ },
+ "CHI-86972": {
+  "bytes": 6683162,
+  "date": "2026-11-21",
+  "duration_s": 312,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.0
+ },
+ "CHI-880E6": {
+  "bytes": 1593496,
+  "date": "2026-11-21",
+  "duration_s": 310,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.3
+ },
+ "CHI-88760": {
+  "bytes": 8287957,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 20.7
+ },
+ "CHI-89589": {
+  "bytes": 2693005,
+  "date": "2026-11-21",
+  "duration_s": 298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.3
+ },
+ "CHI-89FFE": {
+  "bytes": 1772458,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.9
+ },
+ "CHI-8A7B4": {
+  "bytes": 2449122,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.4
+ },
+ "CHI-8AE2C": {
+  "bytes": 2127900,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.0
+ },
+ "CHI-8AEDC": {
+  "bytes": 1264863,
+  "date": "2026-11-21",
+  "duration_s": 289,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.8
+ },
+ "CHI-8BF72": {
+  "bytes": 1437143,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.0
+ },
+ "CHI-8C033": {
+  "bytes": 3146786,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.0
+ },
+ "CHI-8CA56": {
+  "bytes": 3942258,
+  "date": "2026-11-21",
+  "duration_s": 299,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.5
+ },
+ "CHI-8CD29": {
+  "bytes": 1742164,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.1
+ },
+ "CHI-8D0E5": {
+  "bytes": 2564680,
+  "date": "2026-11-21",
+  "duration_s": 277,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.5
+ },
+ "CHI-8D11E": {
+  "bytes": 1896154,
+  "date": "2026-11-21",
+  "duration_s": 245,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.4
+ },
+ "CHI-90069": {
+  "bytes": 1820181,
+  "date": "2026-11-21",
+  "duration_s": 288,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.6
+ },
+ "CHI-90263": {
+  "bytes": 3935992,
+  "date": "2026-11-21",
+  "duration_s": 426,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.4
+ },
+ "CHI-903ED": {
+  "bytes": 3475522,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.7
+ },
+ "CHI-9042E": {
+  "bytes": 2575424,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.0
+ },
+ "CHI-90F51": {
+  "bytes": 4076673,
+  "date": "2026-11-21",
+  "duration_s": 299,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.5
+ },
+ "CHI-91CFA": {
+  "bytes": 1844191,
+  "date": "2026-11-21",
+  "duration_s": 270,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.2
+ },
+ "CHI-91D0A": {
+  "bytes": 4222356,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 27.4
+ },
+ "CHI-92E8C": {
+  "bytes": 3088704,
+  "date": "2026-11-21",
+  "duration_s": 306,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.2
+ },
+ "CHI-95C81": {
+  "bytes": 2780923,
+  "date": "2026-11-21",
+  "duration_s": 298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.7
+ },
+ "CHI-974A0": {
+  "bytes": 2105472,
+  "date": "2026-11-21",
+  "duration_s": 292,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.0
+ },
+ "CHI-97EA3": {
+  "bytes": 2524674,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.1
+ },
+ "CHI-9814D": {
+  "bytes": 2342849,
+  "date": "2026-11-21",
+  "duration_s": 315,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.9
+ },
+ "CHI-98529": {
+  "bytes": 1979650,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.8
+ },
+ "CHI-9888A": {
+  "bytes": 2142956,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.2
+ },
+ "CHI-99AA4": {
+  "bytes": 3802632,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 26.1
+ },
+ "CHI-99E3F": {
+  "bytes": 2294943,
+  "date": "2026-11-21",
+  "duration_s": 300,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.0
+ },
+ "CHI-99E8C": {
+  "bytes": 5724270,
+  "date": "2026-11-21",
+  "duration_s": 293,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 19.4
+ },
+ "CHI-9A403": {
+  "bytes": 1805402,
+  "date": "2026-11-21",
+  "duration_s": 258,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.4
+ },
+ "CHI-9AA8D": {
+  "bytes": 1559765,
+  "date": "2026-11-21",
+  "duration_s": 317,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.6
+ },
+ "CHI-9D29A": {
+  "bytes": 3398336,
+  "date": "2026-11-21",
+  "duration_s": 301,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.7
+ },
+ "CHI-9E73D": {
+  "bytes": 1386088,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.5
+ },
+ "CHI-9F66C": {
+  "bytes": 2099041,
+  "date": "2026-11-21",
+  "duration_s": 292,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.2
+ },
+ "CHI-9FE9C": {
+  "bytes": 2417386,
+  "date": "2026-11-21",
+  "duration_s": 294,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.4
+ },
+ "CHI-A0DAE": {
+  "bytes": 8390897,
+  "date": "2026-11-21",
+  "duration_s": 297,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.6
+ },
+ "CHI-A0ED9": {
+  "bytes": 2744707,
+  "date": "2026-11-21",
+  "duration_s": 328,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.7
+ },
+ "CHI-A17BF": {
+  "bytes": 2535120,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.3
+ },
+ "CHI-A18A1": {
+  "bytes": 2188896,
+  "date": "2026-11-21",
+  "duration_s": 276,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.0
+ },
+ "CHI-A20E7": {
+  "bytes": 3712095,
+  "date": "2026-11-21",
+  "duration_s": 293,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 20.7
+ },
+ "CHI-A356D": {
+  "bytes": 1881196,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.2
+ },
+ "CHI-A3846": {
+  "bytes": 3856642,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.8
+ },
+ "CHI-A3F58": {
+  "bytes": 9534063,
+  "date": "2026-11-21",
+  "duration_s": 315,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.2
+ },
+ "CHI-A4332": {
+  "bytes": 2564441,
+  "date": "2026-11-21",
+  "duration_s": 287,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.6
+ },
+ "CHI-A48F7": {
+  "bytes": 2086521,
+  "date": "2026-11-21",
+  "duration_s": 324,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.3
+ },
+ "CHI-A51B5": {
+  "bytes": 3165530,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.7
+ },
+ "CHI-A8D1F": {
+  "bytes": 2376853,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.1
+ },
+ "CHI-A90FC": {
+  "bytes": 2090224,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 16.0
+ },
+ "CHI-A9A2E": {
+  "bytes": 2032050,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.6
+ },
+ "CHI-A9C04": {
+  "bytes": 1776718,
+  "date": "2026-11-21",
+  "duration_s": 293,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.9
+ },
+ "CHI-A9F59": {
+  "bytes": 1518602,
+  "date": "2026-11-21",
+  "duration_s": 290,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.5
+ },
+ "CHI-AA8A0": {
+  "bytes": 1997178,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 19.3
+ },
+ "CHI-AB071": {
+  "bytes": 1458879,
+  "date": "2026-11-21",
+  "duration_s": 294,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.8
+ },
+ "CHI-ABB4F": {
+  "bytes": 4337336,
+  "date": "2026-11-21",
+  "duration_s": 300,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.4
+ },
+ "CHI-AC304": {
+  "bytes": 1527919,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.3
+ },
+ "CHI-AC745": {
+  "bytes": 3369253,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.3
+ },
+ "CHI-AD42F": {
+  "bytes": 5180339,
+  "date": "2026-11-21",
+  "duration_s": 307,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.3
+ },
+ "CHI-AE654": {
+  "bytes": 2384388,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.4
+ },
+ "CHI-AE83E": {
+  "bytes": 1827833,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.6
+ },
+ "CHI-AEF7B": {
+  "bytes": 2026905,
+  "date": "2026-11-21",
+  "duration_s": 280,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.8
+ },
+ "CHI-AF1F9": {
+  "bytes": 2335435,
+  "date": "2026-11-21",
+  "duration_s": 310,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.1
+ },
+ "CHI-AF846": {
+  "bytes": 3597548,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.5
+ },
+ "CHI-AFD90": {
+  "bytes": 1814992,
+  "date": "2026-11-21",
+  "duration_s": 288,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 19.4
+ },
+ "CHI-B032B": {
+  "bytes": 2158402,
+  "date": "2026-11-21",
+  "duration_s": 283,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.7
+ },
+ "CHI-B0709": {
+  "bytes": 4169824,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.9
+ },
+ "CHI-B0F32": {
+  "bytes": 3975571,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.7
+ },
+ "CHI-B13AF": {
+  "bytes": 3227905,
+  "date": "2026-11-21",
+  "duration_s": 311,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.9
+ },
+ "CHI-B13ED": {
+  "bytes": 4705777,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.1
+ },
+ "CHI-B1AA6": {
+  "bytes": 2787630,
+  "date": "2026-11-21",
+  "duration_s": 285,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.8
+ },
+ "CHI-B20B0": {
+  "bytes": 1937045,
+  "date": "2026-11-21",
+  "duration_s": 301,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.3
+ },
+ "CHI-B2108": {
+  "bytes": 3303304,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.0
+ },
+ "CHI-B290D": {
+  "bytes": 1082198,
+  "date": "2026-11-21",
+  "duration_s": 262,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.9
+ },
+ "CHI-B2AEC": {
+  "bytes": 3212694,
+  "date": "2026-11-21",
+  "duration_s": 315,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.7
+ },
+ "CHI-B2DBF": {
+  "bytes": 5069619,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.1
+ },
+ "CHI-B2FE1": {
+  "bytes": 1944177,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 20.5
+ },
+ "CHI-B36B3": {
+  "bytes": 2354901,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.5
+ },
+ "CHI-B3954": {
+  "bytes": 6370954,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.4
+ },
+ "CHI-B4D39": {
+  "bytes": 2435413,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.5
+ },
+ "CHI-B5465": {
+  "bytes": 1787561,
+  "date": "2026-11-21",
+  "duration_s": 300,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.6
+ },
+ "CHI-B5C22": {
+  "bytes": 3803722,
+  "date": "2026-11-21",
+  "duration_s": 316,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.1
+ },
+ "CHI-B65FC": {
+  "bytes": 2935495,
+  "date": "2026-11-21",
+  "duration_s": 307,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.0
+ },
+ "CHI-B66D0": {
+  "bytes": 3021532,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.8
+ },
+ "CHI-B6A4F": {
+  "bytes": 4349772,
+  "date": "2026-11-21",
+  "duration_s": 290,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.8
+ },
+ "CHI-B870E": {
+  "bytes": 2215189,
+  "date": "2026-11-21",
+  "duration_s": 276,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.8
+ },
+ "CHI-B8873": {
+  "bytes": 2389302,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.8
+ },
+ "CHI-B8ACB": {
+  "bytes": 4048076,
+  "date": "2026-11-21",
+  "duration_s": 331,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.4
+ },
+ "CHI-B9BD2": {
+  "bytes": 8848693,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 18.0
+ },
+ "CHI-B9D71": {
+  "bytes": 2278635,
+  "date": "2026-11-21",
+  "duration_s": 307,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.4
+ },
+ "CHI-B9E2E": {
+  "bytes": 2169805,
+  "date": "2026-11-21",
+  "duration_s": 313,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.0
+ },
+ "CHI-BA747": {
+  "bytes": 2761940,
+  "date": "2026-11-21",
+  "duration_s": 319,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.0
+ },
+ "CHI-BAB29": {
+  "bytes": 4781418,
+  "date": "2026-11-21",
+  "duration_s": 320,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.1
+ },
+ "CHI-BBE44": {
+  "bytes": 1673370,
+  "date": "2026-11-21",
+  "duration_s": 279,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.0
+ },
+ "CHI-BC4DB": {
+  "bytes": 2236235,
+  "date": "2026-11-21",
+  "duration_s": 284,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.7
+ },
+ "CHI-BCEE0": {
+  "bytes": 1897534,
+  "date": "2026-11-21",
+  "duration_s": 329,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.6
+ },
+ "CHI-BDA2E": {
+  "bytes": 1892471,
+  "date": "2026-11-21",
+  "duration_s": 283,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.8
+ },
+ "CHI-BDF60": {
+  "bytes": 2786260,
+  "date": "2026-11-21",
+  "duration_s": 301,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.6
+ },
+ "CHI-BE876": {
+  "bytes": 2722786,
+  "date": "2026-11-21",
+  "duration_s": 287,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.2
+ },
+ "CHI-BF025": {
+  "bytes": 4935378,
+  "date": "2026-11-21",
+  "duration_s": 283,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.1
+ },
+ "CHI-BFB19": {
+  "bytes": 1221728,
+  "date": "2026-11-21",
+  "duration_s": 314,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.6
+ },
+ "CHI-BFB37": {
+  "bytes": 2610287,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.5
+ },
+ "CHI-BFD84": {
+  "bytes": 2483917,
+  "date": "2026-11-21",
+  "duration_s": 267,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.4
+ },
+ "CHI-C1064": {
+  "bytes": 2295691,
+  "date": "2026-11-21",
+  "duration_s": 297,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.5
+ },
+ "CHI-C19CA": {
+  "bytes": 2551234,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.7
+ },
+ "CHI-C1F2C": {
+  "bytes": 1282505,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.7
+ },
+ "CHI-C20E0": {
+  "bytes": 1965820,
+  "date": "2026-11-21",
+  "duration_s": 296,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.2
+ },
+ "CHI-C2902": {
+  "bytes": 1505739,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.7
+ },
+ "CHI-C2F4D": {
+  "bytes": 2110323,
+  "date": "2026-11-21",
+  "duration_s": 288,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.3
+ },
+ "CHI-C3244": {
+  "bytes": 2090660,
+  "date": "2026-11-21",
+  "duration_s": 289,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.6
+ },
+ "CHI-C3653": {
+  "bytes": 2875065,
+  "date": "2026-11-21",
+  "duration_s": 315,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.4
+ },
+ "CHI-C42A8": {
+  "bytes": 2625742,
+  "date": "2026-11-21",
+  "duration_s": 279,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.8
+ },
+ "CHI-C5188": {
+  "bytes": 2227446,
+  "date": "2026-11-21",
+  "duration_s": 294,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.0
+ },
+ "CHI-C68BE": {
+  "bytes": 2153579,
+  "date": "2026-11-21",
+  "duration_s": 309,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.8
+ },
+ "CHI-C68E8": {
+  "bytes": 1951447,
+  "date": "2026-11-21",
+  "duration_s": 321,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.8
+ },
+ "CHI-C6BE7": {
+  "bytes": 7033228,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.3
+ },
+ "CHI-C74B2": {
+  "bytes": 2250271,
+  "date": "2026-11-21",
+  "duration_s": 291,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.8
+ },
+ "CHI-C7E46": {
+  "bytes": 2251364,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.4
+ },
+ "CHI-C8192": {
+  "bytes": 2242749,
+  "date": "2026-11-21",
+  "duration_s": 289,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.9
+ },
+ "CHI-C852E": {
+  "bytes": 2345124,
+  "date": "2026-11-21",
+  "duration_s": 326,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.8
+ },
+ "CHI-C9F50": {
+  "bytes": 2232997,
+  "date": "2026-11-21",
+  "duration_s": 301,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.0
+ },
+ "CHI-CA613": {
+  "bytes": 3998507,
+  "date": "2026-11-21",
+  "duration_s": 291,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.4
+ },
+ "CHI-CA7F1": {
+  "bytes": 2329011,
+  "date": "2026-11-21",
+  "duration_s": 298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.4
+ },
+ "CHI-CAF40": {
+  "bytes": 6265161,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.7
+ },
+ "CHI-CB3A4": {
+  "bytes": 5415434,
+  "date": "2026-11-21",
+  "duration_s": 311,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.4
+ },
+ "CHI-CB47C": {
+  "bytes": 4061322,
+  "date": "2026-11-21",
+  "duration_s": 413,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.0
+ },
+ "CHI-CBA97": {
+  "bytes": 1540248,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.4
+ },
+ "CHI-CBFDA": {
+  "bytes": 7137315,
+  "date": "2026-11-21",
+  "duration_s": 329,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.8
+ },
+ "CHI-CC8A7": {
+  "bytes": 7906599,
+  "date": "2026-11-21",
+  "duration_s": 321,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 18.7
+ },
+ "CHI-CCD7C": {
+  "bytes": 1354095,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.2
+ },
+ "CHI-CE718": {
+  "bytes": 2487035,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.1
+ },
+ "CHI-CFF11": {
+  "bytes": 8175703,
+  "date": "2026-11-21",
+  "duration_s": 297,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.1
+ },
+ "CHI-D0047": {
+  "bytes": 1676044,
+  "date": "2026-11-21",
+  "duration_s": 284,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.8
+ },
+ "CHI-D0CC6": {
+  "bytes": 6252669,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.4
+ },
+ "CHI-D163D": {
+  "bytes": 3178824,
+  "date": "2026-11-21",
+  "duration_s": 300,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.6
+ },
+ "CHI-D1741": {
+  "bytes": 4048173,
+  "date": "2026-11-21",
+  "duration_s": 294,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.9
+ },
+ "CHI-D1D7B": {
+  "bytes": 2698750,
+  "date": "2026-11-21",
+  "duration_s": 284,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.6
+ },
+ "CHI-D1DE5": {
+  "bytes": 2206395,
+  "date": "2026-11-21",
+  "duration_s": 306,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.1
+ },
+ "CHI-D2E09": {
+  "bytes": 3834008,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.3
+ },
+ "CHI-D2FF9": {
+  "bytes": 1656135,
+  "date": "2026-11-21",
+  "duration_s": 332,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.3
+ },
+ "CHI-D36A1": {
+  "bytes": 3236184,
+  "date": "2026-11-21",
+  "duration_s": 261,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.0
+ },
+ "CHI-D6B29": {
+  "bytes": 2790749,
+  "date": "2026-11-21",
+  "duration_s": 293,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.4
+ },
+ "CHI-D766A": {
+  "bytes": 3345018,
+  "date": "2026-11-21",
+  "duration_s": 301,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.0
+ },
+ "CHI-D7D44": {
+  "bytes": 1606663,
+  "date": "2026-11-21",
+  "duration_s": 298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.9
+ },
+ "CHI-D8466": {
+  "bytes": 1821253,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 27.1
+ },
+ "CHI-D8984": {
+  "bytes": 3012184,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.1
+ },
+ "CHI-D8BF2": {
+  "bytes": 1967443,
+  "date": "2026-11-21",
+  "duration_s": 340,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.9
+ },
+ "CHI-D8CCB": {
+  "bytes": 1777519,
+  "date": "2026-11-21",
+  "duration_s": 291,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.7
+ },
+ "CHI-D9AA1": {
+  "bytes": 3050129,
+  "date": "2026-11-21",
+  "duration_s": 317,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 18.4
+ },
+ "CHI-DA3A2": {
+  "bytes": 3312275,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.6
+ },
+ "CHI-DA451": {
+  "bytes": 3166114,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.8
+ },
+ "CHI-DA5AE": {
+  "bytes": 1537952,
+  "date": "2026-11-21",
+  "duration_s": 314,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.3
+ },
+ "CHI-DB2DC": {
+  "bytes": 2181231,
+  "date": "2026-11-21",
+  "duration_s": 269,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.4
+ },
+ "CHI-DB661": {
+  "bytes": 2004287,
+  "date": "2026-11-21",
+  "duration_s": 298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.4
+ },
+ "CHI-DBCBE": {
+  "bytes": 7302825,
+  "date": "2026-11-21",
+  "duration_s": 308,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.2
+ },
+ "CHI-DCFBE": {
+  "bytes": 6143858,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.6
+ },
+ "CHI-DDD10": {
+  "bytes": 8139884,
+  "date": "2026-11-21",
+  "duration_s": 285,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.6
+ },
+ "CHI-DE366": {
+  "bytes": 4870109,
+  "date": "2026-11-21",
+  "duration_s": 293,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.5
+ },
+ "CHI-DEAE8": {
+  "bytes": 2490893,
+  "date": "2026-11-21",
+  "duration_s": 323,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.0
+ },
+ "CHI-DFFA1": {
+  "bytes": 1861431,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.9
+ },
+ "CHI-E00B9": {
+  "bytes": 9533935,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.8
+ },
+ "CHI-E00F2": {
+  "bytes": 2261502,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.2
+ },
+ "CHI-E01A7": {
+  "bytes": 2024051,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.9
+ },
+ "CHI-E0ABB": {
+  "bytes": 4711815,
+  "date": "2026-11-21",
+  "duration_s": 289,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.8
+ },
+ "CHI-E0C3F": {
+  "bytes": 3226686,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.4
+ },
+ "CHI-E1073": {
+  "bytes": 1349625,
+  "date": "2026-11-21",
+  "duration_s": 280,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.0
+ },
+ "CHI-E1952": {
+  "bytes": 2910463,
+  "date": "2026-11-21",
+  "duration_s": 258,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.4
+ },
+ "CHI-E1963": {
+  "bytes": 1723438,
+  "date": "2026-11-21",
+  "duration_s": 308,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.2
+ },
+ "CHI-E3928": {
+  "bytes": 2162016,
+  "date": "2026-11-21",
+  "duration_s": 293,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.4
+ },
+ "CHI-E3C75": {
+  "bytes": 1043575,
+  "date": "2026-11-21",
+  "duration_s": 293,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.3
+ },
+ "CHI-E3EEA": {
+  "bytes": 5780121,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.4
+ },
+ "CHI-E4907": {
+  "bytes": 1966353,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.0
+ },
+ "CHI-E64C0": {
+  "bytes": 2823689,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.1
+ },
+ "CHI-E6A1A": {
+  "bytes": 4084788,
+  "date": "2026-11-21",
+  "duration_s": 295,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.4
+ },
+ "CHI-E7EFE": {
+  "bytes": 2265892,
+  "date": "2026-11-21",
+  "duration_s": 285,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.5
+ },
+ "CHI-E837C": {
+  "bytes": 3248862,
+  "date": "2026-11-21",
+  "duration_s": 295,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.2
+ },
+ "CHI-E8B49": {
+  "bytes": 2012085,
+  "date": "2026-11-21",
+  "duration_s": 294,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.3
+ },
+ "CHI-EA8CD": {
+  "bytes": 7039541,
+  "date": "2026-11-21",
+  "duration_s": 298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 28.0
+ },
+ "CHI-EAC85": {
+  "bytes": 3439090,
+  "date": "2026-11-21",
+  "duration_s": 299,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.6
+ },
+ "CHI-EAED0": {
+  "bytes": 4347024,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.2
+ },
+ "CHI-EC7EA": {
+  "bytes": 1703886,
+  "date": "2026-11-21",
+  "duration_s": 325,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.6
+ },
+ "CHI-ECB31": {
+  "bytes": 4601863,
+  "date": "2026-11-21",
+  "duration_s": 281,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.0
+ },
+ "CHI-ED60E": {
+  "bytes": 1108771,
+  "date": "2026-11-21",
+  "duration_s": 262,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.1
+ },
+ "CHI-EDBEA": {
+  "bytes": 1757630,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.6
+ },
+ "CHI-EEA30": {
+  "bytes": 3902781,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.9
+ },
+ "CHI-EEDAE": {
+  "bytes": 1573378,
+  "date": "2026-11-21",
+  "duration_s": 300,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.3
+ },
+ "CHI-EEF42": {
+  "bytes": 2395283,
+  "date": "2026-11-21",
+  "duration_s": 306,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.3
+ },
+ "CHI-EF73F": {
+  "bytes": 1881311,
+  "date": "2026-11-21",
+  "duration_s": 317,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.9
+ },
+ "CHI-F05D2": {
+  "bytes": 2242768,
+  "date": "2026-11-21",
+  "duration_s": 301,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.8
+ },
+ "CHI-F0884": {
+  "bytes": 3615799,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.5
+ },
+ "CHI-F089C": {
+  "bytes": 4757901,
+  "date": "2026-11-21",
+  "duration_s": 312,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.6
+ },
+ "CHI-F0D7D": {
+  "bytes": 4138937,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.9
+ },
+ "CHI-F0DA2": {
+  "bytes": 3088606,
+  "date": "2026-11-21",
+  "duration_s": 302,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 16.1
+ },
+ "CHI-F0E9A": {
+  "bytes": 3149632,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.4
+ },
+ "CHI-F26C0": {
+  "bytes": 1570065,
+  "date": "2026-11-21",
+  "duration_s": 301,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 19.7
+ },
+ "CHI-F2CF7": {
+  "bytes": 1847516,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.6
+ },
+ "CHI-F30AD": {
+  "bytes": 1585932,
+  "date": "2026-11-21",
+  "duration_s": 273,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.0
+ },
+ "CHI-F38AC": {
+  "bytes": 1296013,
+  "date": "2026-11-21",
+  "duration_s": 294,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.0
+ },
+ "CHI-F3FD3": {
+  "bytes": 1623808,
+  "date": "2026-11-21",
+  "duration_s": 273,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 4.7
+ },
+ "CHI-F4BAE": {
+  "bytes": 1687457,
+  "date": "2026-11-21",
+  "duration_s": 291,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.1
+ },
+ "CHI-F6C96": {
+  "bytes": 2328789,
+  "date": "2026-11-21",
+  "duration_s": 294,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.5
+ },
+ "CHI-F7689": {
+  "bytes": 3626619,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.6
+ },
+ "CHI-F7FC8": {
+  "bytes": 4085496,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.8
+ },
+ "CHI-F88E6": {
+  "bytes": 2194303,
+  "date": "2026-11-21",
+  "duration_s": 264,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.6
+ },
+ "CHI-F8FB4": {
+  "bytes": 1855788,
+  "date": "2026-11-21",
+  "duration_s": 280,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.6
+ },
+ "CHI-F91FC": {
+  "bytes": 2647982,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 29.2
+ },
+ "CHI-F9F66": {
+  "bytes": 2109923,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.7
+ },
+ "CHI-FA947": {
+  "bytes": 3067164,
+  "date": "2026-11-21",
+  "duration_s": 303,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.3
+ },
+ "CHI-FD8E0": {
+  "bytes": 2895127,
+  "date": "2026-11-21",
+  "duration_s": 276,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.0
+ },
+ "CHI-FE981": {
+  "bytes": 1502899,
+  "date": "2026-11-21",
+  "duration_s": 300,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.7
+ },
+ "CHI-FF322": {
+  "bytes": 2312384,
+  "date": "2026-11-21",
+  "duration_s": 304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.4
+ },
+ "CHI-FFB1A": {
+  "bytes": 3096300,
+  "date": "2026-11-21",
+  "duration_s": 305,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.0
+ },
+ "IPP-0685A": {
+  "bytes": 14604382,
+  "date": "2026-11-21",
+  "duration_s": 1658,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 37.8
+ },
+ "IPP-0C8CE": {
+  "bytes": 2753002,
+  "date": "2026-11-21",
+  "duration_s": 566,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 19.3
+ },
+ "IPP-12A06": {
+  "bytes": 9370926,
+  "date": "2026-11-21",
+  "duration_s": 820,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 16.8
+ },
+ "IPP-1AC3B": {
+  "bytes": 4375160,
+  "date": "2026-11-21",
+  "duration_s": 341,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.6
+ },
+ "IPP-1F44B": {
+  "bytes": 1669151,
+  "date": "2026-11-21",
+  "duration_s": 237,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.5
+ },
+ "IPP-2367A": {
+  "bytes": 2854862,
+  "date": "2026-11-21",
+  "duration_s": 540,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 16.5
+ },
+ "IPP-239DA": {
+  "bytes": 16773305,
+  "date": "2026-11-21",
+  "duration_s": 1631,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 40.2
+ },
+ "IPP-25FDE": {
+  "bytes": 23824255,
+  "date": "2026-11-21",
+  "duration_s": 3406,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 79.9
+ },
+ "IPP-2C3E1": {
+  "bytes": 40934914,
+  "date": "2026-11-21",
+  "duration_s": 3424,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 68.8
+ },
+ "IPP-2C3F6": {
+  "bytes": 6903468,
+  "date": "2026-11-21",
+  "duration_s": 1175,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 22.1
+ },
+ "IPP-36AFF": {
+  "bytes": 5039995,
+  "date": "2026-11-21",
+  "duration_s": 658,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.6
+ },
+ "IPP-37867": {
+  "bytes": 54625434,
+  "date": "2026-11-21",
+  "duration_s": 5561,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 117.5
+ },
+ "IPP-3F3A3": {
+  "bytes": 9872672,
+  "date": "2026-11-21",
+  "duration_s": 854,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 19.4
+ },
+ "IPP-4C77F": {
+  "bytes": 3107950,
+  "date": "2026-11-21",
+  "duration_s": 708,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 20.3
+ },
+ "IPP-4CAD1": {
+  "bytes": 52407445,
+  "date": "2026-11-21",
+  "duration_s": 5276,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 45.6
+ },
+ "IPP-52E4D": {
+  "bytes": 52653867,
+  "date": "2026-11-21",
+  "duration_s": 4347,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 50.5
+ },
+ "IPP-539E9": {
+  "bytes": 35155997,
+  "date": "2026-11-21",
+  "duration_s": 3725,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 35.7
+ },
+ "IPP-61305": {
+  "bytes": 37682788,
+  "date": "2026-11-21",
+  "duration_s": 5388,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 220.3
+ },
+ "IPP-618C7": {
+  "bytes": 6201167,
+  "date": "2026-11-21",
+  "duration_s": 858,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.2
+ },
+ "IPP-6611B": {
+  "bytes": 14037245,
+  "date": "2026-11-21",
+  "duration_s": 1343,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 31.7
+ },
+ "IPP-6685B": {
+  "bytes": 11577232,
+  "date": "2026-11-21",
+  "duration_s": 1107,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.2
+ },
+ "IPP-6AC7A": {
+  "bytes": 50148388,
+  "date": "2026-11-21",
+  "duration_s": 5440,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 99.1
+ },
+ "IPP-6DB47": {
+  "bytes": 15282066,
+  "date": "2026-11-21",
+  "duration_s": 1912,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 25.7
+ },
+ "IPP-77743": {
+  "bytes": 46640108,
+  "date": "2026-11-21",
+  "duration_s": 4589,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 88.0
+ },
+ "IPP-7E413": {
+  "bytes": 54019530,
+  "date": "2026-11-21",
+  "duration_s": 5060,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 166.8
+ },
+ "IPP-7F641": {
+  "bytes": 47765060,
+  "date": "2026-11-21",
+  "duration_s": 5497,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 103.2
+ },
+ "IPP-89AE4": {
+  "bytes": 26867474,
+  "date": "2026-11-21",
+  "duration_s": 3251,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 40.8
+ },
+ "IPP-91BF3": {
+  "bytes": 55838882,
+  "date": "2026-11-21",
+  "duration_s": 5389,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 66.9
+ },
+ "IPP-9767C": {
+  "bytes": 24976407,
+  "date": "2026-11-21",
+  "duration_s": 3356,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 26.9
+ },
+ "IPP-9EF18": {
+  "bytes": 25838791,
+  "date": "2026-11-21",
+  "duration_s": 2868,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 44.3
+ },
+ "IPP-A21D2": {
+  "bytes": 12781426,
+  "date": "2026-11-21",
+  "duration_s": 1293,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.4
+ },
+ "IPP-A2A7C": {
+  "bytes": 10732125,
+  "date": "2026-11-21",
+  "duration_s": 1190,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 23.1
+ },
+ "IPP-A9280": {
+  "bytes": 28155728,
+  "date": "2026-11-21",
+  "duration_s": 3321,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 87.3
+ },
+ "IPP-BDF0E": {
+  "bytes": 5467520,
+  "date": "2026-11-21",
+  "duration_s": 681,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 37.4
+ },
+ "IPP-E8508": {
+  "bytes": 29406061,
+  "date": "2026-11-21",
+  "duration_s": 3339,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 99.0
+ },
+ "IPP-F1C67": {
+  "bytes": 54611155,
+  "date": "2026-11-21",
+  "duration_s": 5411,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 96.4
+ },
+ "IPP-F3EBB": {
+  "bytes": 5396954,
+  "date": "2026-11-21",
+  "duration_s": 818,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 43.0
+ },
+ "IPP-F5C4D": {
+  "bytes": 23428733,
+  "date": "2026-11-21",
+  "duration_s": 1663,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 45.1
+ },
+ "MLS-03E08": {
+  "bytes": 12186517,
+  "date": "2026-11-21",
+  "duration_s": 2263,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 16.8
+ },
+ "MLS-04954": {
+  "bytes": 11240558,
+  "date": "2026-11-21",
+  "duration_s": 2309,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 18.1
+ },
+ "MLS-09327": {
+  "bytes": 6065836,
+  "date": "2026-11-21",
+  "duration_s": 1375,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 24.9
+ },
+ "MLS-16C53": {
+  "bytes": 1403411,
+  "date": "2026-11-21",
+  "duration_s": 298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.9
+ },
+ "MLS-1FFCE": {
+  "bytes": 20399550,
+  "date": "2026-11-21",
+  "duration_s": 3176,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 59.3
+ },
+ "MLS-23D17": {
+  "bytes": 30623504,
+  "date": "2026-11-21",
+  "duration_s": 2655,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 66.6
+ },
+ "MLS-2AA0B": {
+  "bytes": 32773137,
+  "date": "2026-11-21",
+  "duration_s": 3349,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 50.7
+ },
+ "MLS-37F66": {
+  "bytes": 16360804,
+  "date": "2026-11-21",
+  "duration_s": 2015,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 62.9
+ },
+ "MLS-39EAD": {
+  "bytes": 19908280,
+  "date": "2026-11-21",
+  "duration_s": 2629,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 34.4
+ },
+ "MLS-42794": {
+  "bytes": 16739887,
+  "date": "2026-11-21",
+  "duration_s": 2224,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 38.6
+ },
+ "MLS-455EE": {
+  "bytes": 21527441,
+  "date": "2026-11-21",
+  "duration_s": 2243,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 34.1
+ },
+ "MLS-468A7": {
+  "bytes": 10851732,
+  "date": "2026-11-21",
+  "duration_s": 963,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 18.6
+ },
+ "MLS-4AA61": {
+  "bytes": 7746319,
+  "date": "2026-11-21",
+  "duration_s": 1725,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 69.9
+ },
+ "MLS-5242A": {
+  "bytes": 13649658,
+  "date": "2026-11-21",
+  "duration_s": 772,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.3
+ },
+ "MLS-6A8A0": {
+  "bytes": 12305215,
+  "date": "2026-11-21",
+  "duration_s": 1217,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 21.3
+ },
+ "MLS-7F8A3": {
+  "bytes": 12212135,
+  "date": "2026-11-21",
+  "duration_s": 1924,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 51.5
+ },
+ "MLS-88811": {
+  "bytes": 15383891,
+  "date": "2026-11-21",
+  "duration_s": 2882,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 22.4
+ },
+ "MLS-92F26": {
+  "bytes": 1482535,
+  "date": "2026-11-21",
+  "duration_s": 375,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.7
+ },
+ "MLS-99933": {
+  "bytes": 18619985,
+  "date": "2026-11-21",
+  "duration_s": 2130,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 26.0
+ },
+ "MLS-99ECF": {
+  "bytes": 7275629,
+  "date": "2026-11-21",
+  "duration_s": 1363,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 22.6
+ },
+ "MLS-A3102": {
+  "bytes": 11750357,
+  "date": "2026-11-21",
+  "duration_s": 1360,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 21.2
+ },
+ "MLS-AA020": {
+  "bytes": 8417828,
+  "date": "2026-11-21",
+  "duration_s": 1770,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 51.6
+ },
+ "MLS-B287C": {
+  "bytes": 25307980,
+  "date": "2026-11-21",
+  "duration_s": 4440,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 112.8
+ },
+ "MLS-C076A": {
+  "bytes": 9517486,
+  "date": "2026-11-21",
+  "duration_s": 1276,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 16.1
+ },
+ "MLS-C123F": {
+  "bytes": 12604428,
+  "date": "2026-11-21",
+  "duration_s": 1476,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 32.2
+ },
+ "MLS-C96FD": {
+  "bytes": 13543287,
+  "date": "2026-11-21",
+  "duration_s": 2112,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 62.9
+ },
+ "MLS-CD4ED": {
+  "bytes": 10365192,
+  "date": "2026-11-21",
+  "duration_s": 894,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.9
+ },
+ "MLS-D11E0": {
+  "bytes": 7778619,
+  "date": "2026-11-21",
+  "duration_s": 1588,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 19.3
+ },
+ "MLS-D7FE5": {
+  "bytes": 8784823,
+  "date": "2026-11-21",
+  "duration_s": 1537,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 107.7
+ },
+ "MLS-E8022": {
+  "bytes": 22031123,
+  "date": "2026-11-21",
+  "duration_s": 4776,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 284.9
+ },
+ "MLS-F74D1": {
+  "bytes": 11313404,
+  "date": "2026-11-21",
+  "duration_s": 2169,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 38.7
+ },
+ "NIH-0145B": {
+  "bytes": 38861672,
+  "date": "2026-11-21",
+  "duration_s": 3567,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 88.4
+ },
+ "NIH-0309C": {
+  "bytes": 46075806,
+  "date": "2026-11-21",
+  "duration_s": 4153,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 80.0
+ },
+ "NIH-051D0": {
+  "bytes": 48355995,
+  "date": "2026-11-21",
+  "duration_s": 3822,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 82.1
+ },
+ "NIH-053DB": {
+  "bytes": 30358485,
+  "date": "2026-11-21",
+  "duration_s": 3264,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 36.2
+ },
+ "NIH-076C6": {
+  "bytes": 45677646,
+  "date": "2026-11-21",
+  "duration_s": 4088,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 84.9
+ },
+ "NIH-0A695": {
+  "bytes": 31435085,
+  "date": "2026-11-21",
+  "duration_s": 2658,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 106.4
+ },
+ "NIH-0C6B4": {
+  "bytes": 42797392,
+  "date": "2026-11-21",
+  "duration_s": 3460,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 76.4
+ },
+ "NIH-0CA44": {
+  "bytes": 33634354,
+  "date": "2026-11-21",
+  "duration_s": 2996,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 32.5
+ },
+ "NIH-1290B": {
+  "bytes": 32948010,
+  "date": "2026-11-21",
+  "duration_s": 3769,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 62.8
+ },
+ "NIH-13F57": {
+  "bytes": 34523852,
+  "date": "2026-11-21",
+  "duration_s": 3813,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 74.7
+ },
+ "NIH-1562C": {
+  "bytes": 35403960,
+  "date": "2026-11-21",
+  "duration_s": 4211,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 35.4
+ },
+ "NIH-157F0": {
+  "bytes": 48567538,
+  "date": "2026-11-21",
+  "duration_s": 4268,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 155.3
+ },
+ "NIH-17316": {
+  "bytes": 30818882,
+  "date": "2026-11-21",
+  "duration_s": 3433,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 34.1
+ },
+ "NIH-185AE": {
+  "bytes": 68997207,
+  "date": "2026-11-21",
+  "duration_s": 3837,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 169.2
+ },
+ "NIH-1A08C": {
+  "bytes": 40389751,
+  "date": "2026-11-21",
+  "duration_s": 4464,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 93.2
+ },
+ "NIH-1A87A": {
+  "bytes": 35624737,
+  "date": "2026-11-21",
+  "duration_s": 3574,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 71.2
+ },
+ "NIH-1C6A4": {
+  "bytes": 25289713,
+  "date": "2026-11-21",
+  "duration_s": 3496,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 38.8
+ },
+ "NIH-20C75": {
+  "bytes": 27971171,
+  "date": "2026-11-21",
+  "duration_s": 3626,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 128.1
+ },
+ "NIH-215F4": {
+  "bytes": 54857459,
+  "date": "2026-11-21",
+  "duration_s": 3028,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 77.1
+ },
+ "NIH-22AB3": {
+  "bytes": 76190023,
+  "date": "2026-11-21",
+  "duration_s": 4952,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 204.0
+ },
+ "NIH-25831": {
+  "bytes": 29436520,
+  "date": "2026-11-21",
+  "duration_s": 2973,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 39.9
+ },
+ "NIH-286CA": {
+  "bytes": 35720974,
+  "date": "2026-11-21",
+  "duration_s": 3529,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 194.6
+ },
+ "NIH-29EBA": {
+  "bytes": 32713560,
+  "date": "2026-11-21",
+  "duration_s": 3635,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 68.6
+ },
+ "NIH-2B569": {
+  "bytes": 47810907,
+  "date": "2026-11-21",
+  "duration_s": 4090,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 166.1
+ },
+ "NIH-309C1": {
+  "bytes": 49755213,
+  "date": "2026-11-21",
+  "duration_s": 4785,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 69.4
+ },
+ "NIH-37619": {
+  "bytes": 41069170,
+  "date": "2026-11-21",
+  "duration_s": 3388,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 62.3
+ },
+ "NIH-38AE1": {
+  "bytes": 32853405,
+  "date": "2026-11-21",
+  "duration_s": 4107,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 118.1
+ },
+ "NIH-40178": {
+  "bytes": 28757258,
+  "date": "2026-11-21",
+  "duration_s": 2881,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 102.0
+ },
+ "NIH-41CE7": {
+  "bytes": 30504934,
+  "date": "2026-11-21",
+  "duration_s": 3669,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 63.9
+ },
+ "NIH-41E3F": {
+  "bytes": 48137217,
+  "date": "2026-11-21",
+  "duration_s": 2700,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 63.6
+ },
+ "NIH-42840": {
+  "bytes": 43047049,
+  "date": "2026-11-21",
+  "duration_s": 3820,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 126.9
+ },
+ "NIH-42DAB": {
+  "bytes": 21760531,
+  "date": "2026-11-21",
+  "duration_s": 2568,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 20.0
+ },
+ "NIH-430D4": {
+  "bytes": 33970214,
+  "date": "2026-11-21",
+  "duration_s": 3582,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 35.0
+ },
+ "NIH-44AFC": {
+  "bytes": 56334929,
+  "date": "2026-11-21",
+  "duration_s": 4518,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 146.9
+ },
+ "NIH-45458": {
+  "bytes": 42500377,
+  "date": "2026-11-21",
+  "duration_s": 4163,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 108.5
+ },
+ "NIH-46740": {
+  "bytes": 49009459,
+  "date": "2026-11-21",
+  "duration_s": 3957,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 67.7
+ },
+ "NIH-46D8E": {
+  "bytes": 51885833,
+  "date": "2026-11-21",
+  "duration_s": 4208,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 91.6
+ },
+ "NIH-4826D": {
+  "bytes": 39952762,
+  "date": "2026-11-21",
+  "duration_s": 3486,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 79.4
+ },
+ "NIH-4EB27": {
+  "bytes": 32049783,
+  "date": "2026-11-21",
+  "duration_s": 4338,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 82.4
+ },
+ "NIH-4FA68": {
+  "bytes": 53453279,
+  "date": "2026-11-21",
+  "duration_s": 3933,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 151.1
+ },
+ "NIH-52E07": {
+  "bytes": 40557776,
+  "date": "2026-11-21",
+  "duration_s": 3340,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 101.4
+ },
+ "NIH-53638": {
+  "bytes": 35750145,
+  "date": "2026-11-21",
+  "duration_s": 3935,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 53.6
+ },
+ "NIH-53C0F": {
+  "bytes": 24616982,
+  "date": "2026-11-21",
+  "duration_s": 4201,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 115.6
+ },
+ "NIH-556FE": {
+  "bytes": 30527530,
+  "date": "2026-11-21",
+  "duration_s": 3555,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 71.4
+ },
+ "NIH-56022": {
+  "bytes": 28931964,
+  "date": "2026-11-21",
+  "duration_s": 2925,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 62.5
+ },
+ "NIH-560CB": {
+  "bytes": 28210070,
+  "date": "2026-11-21",
+  "duration_s": 3644,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 106.2
+ },
+ "NIH-57740": {
+  "bytes": 60214957,
+  "date": "2026-11-21",
+  "duration_s": 4029,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 86.7
+ },
+ "NIH-57CA8": {
+  "bytes": 38842044,
+  "date": "2026-11-21",
+  "duration_s": 3961,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 59.4
+ },
+ "NIH-5A23E": {
+  "bytes": 41171274,
+  "date": "2026-11-21",
+  "duration_s": 3958,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 76.2
+ },
+ "NIH-5A312": {
+  "bytes": 23021759,
+  "date": "2026-11-21",
+  "duration_s": 4197,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 125.3
+ },
+ "NIH-5A9DC": {
+  "bytes": 28513346,
+  "date": "2026-11-21",
+  "duration_s": 3039,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 66.8
+ },
+ "NIH-5C1DE": {
+  "bytes": 55293191,
+  "date": "2026-11-21",
+  "duration_s": 4260,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 91.7
+ },
+ "NIH-5C676": {
+  "bytes": 31841878,
+  "date": "2026-11-21",
+  "duration_s": 3457,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 30.9
+ },
+ "NIH-5C978": {
+  "bytes": 43126203,
+  "date": "2026-11-21",
+  "duration_s": 4180,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 43.9
+ },
+ "NIH-5CF8C": {
+  "bytes": 70206553,
+  "date": "2026-11-21",
+  "duration_s": 3890,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 133.7
+ },
+ "NIH-5E62F": {
+  "bytes": 43515373,
+  "date": "2026-11-21",
+  "duration_s": 3531,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 167.4
+ },
+ "NIH-5F270": {
+  "bytes": 28923758,
+  "date": "2026-11-21",
+  "duration_s": 3849,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 85.8
+ },
+ "NIH-61317": {
+  "bytes": 51522559,
+  "date": "2026-11-21",
+  "duration_s": 3661,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 264.4
+ },
+ "NIH-6477C": {
+  "bytes": 27878697,
+  "date": "2026-11-21",
+  "duration_s": 3304,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 92.3
+ },
+ "NIH-64B86": {
+  "bytes": 52773075,
+  "date": "2026-11-21",
+  "duration_s": 4566,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 103.1
+ },
+ "NIH-69198": {
+  "bytes": 50072252,
+  "date": "2026-11-21",
+  "duration_s": 3515,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 133.3
+ },
+ "NIH-6ACB1": {
+  "bytes": 20886968,
+  "date": "2026-11-21",
+  "duration_s": 4414,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 121.9
+ },
+ "NIH-6CC38": {
+  "bytes": 50267361,
+  "date": "2026-11-21",
+  "duration_s": 3102,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 123.5
+ },
+ "NIH-6E26C": {
+  "bytes": 84214270,
+  "date": "2026-11-21",
+  "duration_s": 3433,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 139.1
+ },
+ "NIH-6EC77": {
+  "bytes": 35840167,
+  "date": "2026-11-21",
+  "duration_s": 3683,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 90.3
+ },
+ "NIH-6EF42": {
+  "bytes": 33313423,
+  "date": "2026-11-21",
+  "duration_s": 3258,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 68.2
+ },
+ "NIH-706D9": {
+  "bytes": 58063683,
+  "date": "2026-11-21",
+  "duration_s": 3941,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 79.8
+ },
+ "NIH-7110D": {
+  "bytes": 26348171,
+  "date": "2026-11-21",
+  "duration_s": 4124,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 77.1
+ },
+ "NIH-7371A": {
+  "bytes": 38772275,
+  "date": "2026-11-21",
+  "duration_s": 4036,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 125.3
+ },
+ "NIH-76019": {
+  "bytes": 33700179,
+  "date": "2026-11-21",
+  "duration_s": 4022,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 82.6
+ },
+ "NIH-7A750": {
+  "bytes": 20545579,
+  "date": "2026-11-21",
+  "duration_s": 3089,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 101.9
+ },
+ "NIH-7AB81": {
+  "bytes": 33648988,
+  "date": "2026-11-21",
+  "duration_s": 3208,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 295.3
+ },
+ "NIH-8078A": {
+  "bytes": 45234739,
+  "date": "2026-11-21",
+  "duration_s": 3386,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 96.9
+ },
+ "NIH-814B9": {
+  "bytes": 34529117,
+  "date": "2026-11-21",
+  "duration_s": 3489,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 110.5
+ },
+ "NIH-85CEA": {
+  "bytes": 45816370,
+  "date": "2026-11-21",
+  "duration_s": 3777,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 86.6
+ },
+ "NIH-87A82": {
+  "bytes": 39060724,
+  "date": "2026-11-21",
+  "duration_s": 4079,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 131.3
+ },
+ "NIH-8B358": {
+  "bytes": 44348912,
+  "date": "2026-11-21",
+  "duration_s": 3480,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 169.8
+ },
+ "NIH-8CD06": {
+  "bytes": 67922502,
+  "date": "2026-11-21",
+  "duration_s": 3992,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 193.8
+ },
+ "NIH-8E9A0": {
+  "bytes": 37453531,
+  "date": "2026-11-21",
+  "duration_s": 3760,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 127.5
+ },
+ "NIH-8F95B": {
+  "bytes": 32322374,
+  "date": "2026-11-21",
+  "duration_s": 4168,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 66.7
+ },
+ "NIH-8FF12": {
+  "bytes": 40696569,
+  "date": "2026-11-21",
+  "duration_s": 3255,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 107.4
+ },
+ "NIH-93AC3": {
+  "bytes": 41914858,
+  "date": "2026-11-21",
+  "duration_s": 3831,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 149.8
+ },
+ "NIH-95E31": {
+  "bytes": 60153355,
+  "date": "2026-11-21",
+  "duration_s": 3999,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 126.1
+ },
+ "NIH-975B6": {
+  "bytes": 35652013,
+  "date": "2026-11-21",
+  "duration_s": 3103,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 108.3
+ },
+ "NIH-99072": {
+  "bytes": 36858194,
+  "date": "2026-11-21",
+  "duration_s": 3659,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 106.4
+ },
+ "NIH-9AC5E": {
+  "bytes": 31691223,
+  "date": "2026-11-21",
+  "duration_s": 3613,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 77.2
+ },
+ "NIH-A254F": {
+  "bytes": 35330655,
+  "date": "2026-11-21",
+  "duration_s": 3481,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 118.0
+ },
+ "NIH-A6305": {
+  "bytes": 51019430,
+  "date": "2026-11-21",
+  "duration_s": 3939,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 160.8
+ },
+ "NIH-A9BE3": {
+  "bytes": 46966424,
+  "date": "2026-11-21",
+  "duration_s": 3681,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 168.6
+ },
+ "NIH-AAD42": {
+  "bytes": 25441211,
+  "date": "2026-11-21",
+  "duration_s": 3612,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 121.7
+ },
+ "NIH-AC1F3": {
+  "bytes": 62640912,
+  "date": "2026-11-21",
+  "duration_s": 3615,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 44.4
+ },
+ "NIH-AD73C": {
+  "bytes": 36171097,
+  "date": "2026-11-21",
+  "duration_s": 4281,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 146.5
+ },
+ "NIH-ADD91": {
+  "bytes": 34479580,
+  "date": "2026-11-21",
+  "duration_s": 4170,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 179.0
+ },
+ "NIH-AF1B2": {
+  "bytes": 37826254,
+  "date": "2026-11-21",
+  "duration_s": 3544,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 120.5
+ },
+ "NIH-B18FF": {
+  "bytes": 70936595,
+  "date": "2026-11-21",
+  "duration_s": 3770,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 111.9
+ },
+ "NIH-B254E": {
+  "bytes": 39360670,
+  "date": "2026-11-21",
+  "duration_s": 3626,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 58.1
+ },
+ "NIH-B404C": {
+  "bytes": 48243512,
+  "date": "2026-11-21",
+  "duration_s": 3448,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 62.6
+ },
+ "NIH-B7417": {
+  "bytes": 46378524,
+  "date": "2026-11-21",
+  "duration_s": 2807,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 107.8
+ },
+ "NIH-B81B8": {
+  "bytes": 35627238,
+  "date": "2026-11-21",
+  "duration_s": 3877,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 73.4
+ },
+ "NIH-B9136": {
+  "bytes": 21507657,
+  "date": "2026-11-21",
+  "duration_s": 3628,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 105.1
+ },
+ "NIH-B91EE": {
+  "bytes": 34403415,
+  "date": "2026-11-21",
+  "duration_s": 3345,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 108.8
+ },
+ "NIH-B9D3A": {
+  "bytes": 65668002,
+  "date": "2026-11-21",
+  "duration_s": 3885,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 147.3
+ },
+ "NIH-BA138": {
+  "bytes": 105948280,
+  "date": "2026-11-21",
+  "duration_s": 4205,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 180.0
+ },
+ "NIH-BBA87": {
+  "bytes": 39255141,
+  "date": "2026-11-21",
+  "duration_s": 3580,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 99.8
+ },
+ "NIH-BC7AC": {
+  "bytes": 34516870,
+  "date": "2026-11-21",
+  "duration_s": 4298,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 216.6
+ },
+ "NIH-BCA4B": {
+  "bytes": 50661044,
+  "date": "2026-11-21",
+  "duration_s": 3966,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 232.1
+ },
+ "NIH-BD6AC": {
+  "bytes": 62777333,
+  "date": "2026-11-21",
+  "duration_s": 4431,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 88.6
+ },
+ "NIH-C03CC": {
+  "bytes": 47683972,
+  "date": "2026-11-21",
+  "duration_s": 3771,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 120.3
+ },
+ "NIH-C0CCC": {
+  "bytes": 41173983,
+  "date": "2026-11-21",
+  "duration_s": 3641,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 206.7
+ },
+ "NIH-C26FB": {
+  "bytes": 40327342,
+  "date": "2026-11-21",
+  "duration_s": 3383,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 131.9
+ },
+ "NIH-C377D": {
+  "bytes": 20688455,
+  "date": "2026-11-21",
+  "duration_s": 2853,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 118.6
+ },
+ "NIH-C7B18": {
+  "bytes": 35477668,
+  "date": "2026-11-21",
+  "duration_s": 3243,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 126.7
+ },
+ "NIH-C8D8D": {
+  "bytes": 30025801,
+  "date": "2026-11-21",
+  "duration_s": 3193,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 60.9
+ },
+ "NIH-CC37E": {
+  "bytes": 31492963,
+  "date": "2026-11-21",
+  "duration_s": 3672,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 167.2
+ },
+ "NIH-CF017": {
+  "bytes": 30305950,
+  "date": "2026-11-21",
+  "duration_s": 3807,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 157.4
+ },
+ "NIH-D157F": {
+  "bytes": 31207903,
+  "date": "2026-11-21",
+  "duration_s": 3786,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 148.2
+ },
+ "NIH-D26DD": {
+  "bytes": 28903044,
+  "date": "2026-11-21",
+  "duration_s": 4239,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 158.5
+ },
+ "NIH-D3995": {
+  "bytes": 54095646,
+  "date": "2026-11-21",
+  "duration_s": 3627,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 39.9
+ },
+ "NIH-D9F0E": {
+  "bytes": 44655039,
+  "date": "2026-11-21",
+  "duration_s": 4327,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 146.5
+ },
+ "NIH-DBE9D": {
+  "bytes": 59588940,
+  "date": "2026-11-21",
+  "duration_s": 3853,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 150.2
+ },
+ "NIH-DC38F": {
+  "bytes": 63349076,
+  "date": "2026-11-21",
+  "duration_s": 4043,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 55.7
+ },
+ "NIH-E2402": {
+  "bytes": 49481549,
+  "date": "2026-11-21",
+  "duration_s": 3854,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 129.4
+ },
+ "NIH-E742D": {
+  "bytes": 41831740,
+  "date": "2026-11-21",
+  "duration_s": 4163,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 218.9
+ },
+ "NIH-E785B": {
+  "bytes": 35005755,
+  "date": "2026-11-21",
+  "duration_s": 4262,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 120.4
+ },
+ "NIH-E7975": {
+  "bytes": 35720644,
+  "date": "2026-11-21",
+  "duration_s": 3875,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 84.7
+ },
+ "NIH-E918C": {
+  "bytes": 37457855,
+  "date": "2026-11-21",
+  "duration_s": 3184,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 71.7
+ },
+ "NIH-E9576": {
+  "bytes": 37341813,
+  "date": "2026-11-21",
+  "duration_s": 3732,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 184.9
+ },
+ "NIH-EA0B1": {
+  "bytes": 46515656,
+  "date": "2026-11-21",
+  "duration_s": 4006,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 136.2
+ },
+ "NIH-EAD99": {
+  "bytes": 63607668,
+  "date": "2026-11-21",
+  "duration_s": 3596,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 114.9
+ },
+ "NIH-EC41A": {
+  "bytes": 39060504,
+  "date": "2026-11-21",
+  "duration_s": 3292,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 64.0
+ },
+ "NIH-EC654": {
+  "bytes": 26460987,
+  "date": "2026-11-21",
+  "duration_s": 4084,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 71.2
+ },
+ "NIH-EE18F": {
+  "bytes": 30844336,
+  "date": "2026-11-21",
+  "duration_s": 4008,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 113.5
+ },
+ "NIH-F65C2": {
+  "bytes": 38662692,
+  "date": "2026-11-21",
+  "duration_s": 3964,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 195.9
+ },
+ "NIH-F8433": {
+  "bytes": 30857018,
+  "date": "2026-11-21",
+  "duration_s": 3549,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 64.2
+ },
+ "NIH-FA285": {
+  "bytes": 43401993,
+  "date": "2026-11-21",
+  "duration_s": 3846,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 78.8
+ },
+ "NIH-FA87D": {
+  "bytes": 27255288,
+  "date": "2026-11-21",
+  "duration_s": 3655,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 123.1
+ },
+ "NIH-FC81B": {
+  "bytes": 40438238,
+  "date": "2026-11-21",
+  "duration_s": 3595,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 100.9
+ },
+ "NIH-FD712": {
+  "bytes": 35261644,
+  "date": "2026-11-21",
+  "duration_s": 3930,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 126.8
+ },
+ "NIH-FDE28": {
+  "bytes": 95591553,
+  "date": "2026-11-21",
+  "duration_s": 4197,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 129.9
+ },
+ "NIH-FECDB": {
+  "bytes": 60437914,
+  "date": "2026-11-21",
+  "duration_s": 2478,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 96.7
+ },
+ "NIH-FF338": {
+  "bytes": 48851714,
+  "date": "2026-11-21",
+  "duration_s": 3473,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 55.1
+ },
+ "NIH-FF709": {
+  "bytes": 30634132,
+  "date": "2026-11-21",
+  "duration_s": 3659,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 91.0
+ },
+ "Ubi-04A26": {
+  "bytes": 3717843,
+  "date": "2026-11-21",
+  "duration_s": 376,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 45.1
+ },
+ "Ubi-07DAA": {
+  "bytes": 3763521,
+  "date": "2026-11-21",
+  "duration_s": 358,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 27.4
+ },
+ "Ubi-0835E": {
+  "bytes": 4257968,
+  "date": "2026-11-21",
+  "duration_s": 354,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 30.1
+ },
+ "Ubi-0A5FC": {
+  "bytes": 2625026,
+  "date": "2026-11-21",
+  "duration_s": 349,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 29.9
+ },
+ "Ubi-0ABD7": {
+  "bytes": 2535400,
+  "date": "2026-11-21",
+  "duration_s": 409,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 30.1
+ },
+ "Ubi-0E6B2": {
+  "bytes": 3680730,
+  "date": "2026-11-21",
+  "duration_s": 358,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.2
+ },
+ "Ubi-124E3": {
+  "bytes": 2623554,
+  "date": "2026-11-21",
+  "duration_s": 356,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.0
+ },
+ "Ubi-14C99": {
+  "bytes": 3167694,
+  "date": "2026-11-21",
+  "duration_s": 319,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.5
+ },
+ "Ubi-25D3A": {
+  "bytes": 2656160,
+  "date": "2026-11-21",
+  "duration_s": 390,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 23.7
+ },
+ "Ubi-2657F": {
+  "bytes": 1663499,
+  "date": "2026-11-21",
+  "duration_s": 392,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 5.6
+ },
+ "Ubi-271BF": {
+  "bytes": 2584918,
+  "date": "2026-11-21",
+  "duration_s": 352,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 34.9
+ },
+ "Ubi-2B91F": {
+  "bytes": 3010846,
+  "date": "2026-11-21",
+  "duration_s": 364,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.6
+ },
+ "Ubi-2DDEE": {
+  "bytes": 2500640,
+  "date": "2026-11-21",
+  "duration_s": 362,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.9
+ },
+ "Ubi-35674": {
+  "bytes": 2386914,
+  "date": "2026-11-21",
+  "duration_s": 341,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.9
+ },
+ "Ubi-37049": {
+  "bytes": 1515706,
+  "date": "2026-11-21",
+  "duration_s": 366,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 22.8
+ },
+ "Ubi-3971C": {
+  "bytes": 4570946,
+  "date": "2026-11-21",
+  "duration_s": 423,
+  "format_id": "134",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.9
+ },
+ "Ubi-3D71D": {
+  "bytes": 2101275,
+  "date": "2026-11-21",
+  "duration_s": 367,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 38.8
+ },
+ "Ubi-42338": {
+  "bytes": 4839484,
+  "date": "2026-11-21",
+  "duration_s": 365,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 18.3
+ },
+ "Ubi-4A35B": {
+  "bytes": 2601744,
+  "date": "2026-11-21",
+  "duration_s": 365,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 23.6
+ },
+ "Ubi-4B26C": {
+  "bytes": 3570504,
+  "date": "2026-11-21",
+  "duration_s": 348,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.2
+ },
+ "Ubi-4C9E6": {
+  "bytes": 3942789,
+  "date": "2026-11-21",
+  "duration_s": 377,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 22.0
+ },
+ "Ubi-5311A": {
+  "bytes": 2363374,
+  "date": "2026-11-21",
+  "duration_s": 325,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 18.0
+ },
+ "Ubi-54E35": {
+  "bytes": 3831175,
+  "date": "2026-11-21",
+  "duration_s": 373,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.4
+ },
+ "Ubi-5547D": {
+  "bytes": 3149937,
+  "date": "2026-11-21",
+  "duration_s": 380,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 25.0
+ },
+ "Ubi-5ABD0": {
+  "bytes": 3099107,
+  "date": "2026-11-21",
+  "duration_s": 346,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 11.8
+ },
+ "Ubi-5B0BF": {
+  "bytes": 2244543,
+  "date": "2026-11-21",
+  "duration_s": 322,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.7
+ },
+ "Ubi-5F0A5": {
+  "bytes": 2928923,
+  "date": "2026-11-21",
+  "duration_s": 368,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 26.9
+ },
+ "Ubi-5F667": {
+  "bytes": 3711672,
+  "date": "2026-11-21",
+  "duration_s": 363,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.3
+ },
+ "Ubi-5F757": {
+  "bytes": 2647864,
+  "date": "2026-11-21",
+  "duration_s": 339,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 18.1
+ },
+ "Ubi-65272": {
+  "bytes": 1870887,
+  "date": "2026-11-21",
+  "duration_s": 356,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.5
+ },
+ "Ubi-672B2": {
+  "bytes": 2816070,
+  "date": "2026-11-21",
+  "duration_s": 362,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.1
+ },
+ "Ubi-690BF": {
+  "bytes": 4046129,
+  "date": "2026-11-21",
+  "duration_s": 363,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 23.6
+ },
+ "Ubi-71466": {
+  "bytes": 3100194,
+  "date": "2026-11-21",
+  "duration_s": 351,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 15.9
+ },
+ "Ubi-7180D": {
+  "bytes": 2642910,
+  "date": "2026-11-21",
+  "duration_s": 319,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.8
+ },
+ "Ubi-7784E": {
+  "bytes": 2473967,
+  "date": "2026-11-21",
+  "duration_s": 369,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 20.8
+ },
+ "Ubi-78245": {
+  "bytes": 2038333,
+  "date": "2026-11-21",
+  "duration_s": 368,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 20.8
+ },
+ "Ubi-7FE50": {
+  "bytes": 1678575,
+  "date": "2026-11-21",
+  "duration_s": 360,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.2
+ },
+ "Ubi-84C30": {
+  "bytes": 2911980,
+  "date": "2026-11-21",
+  "duration_s": 341,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.2
+ },
+ "Ubi-89755": {
+  "bytes": 2250344,
+  "date": "2026-11-21",
+  "duration_s": 326,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.8
+ },
+ "Ubi-904E6": {
+  "bytes": 4184945,
+  "date": "2026-11-21",
+  "duration_s": 363,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.2
+ },
+ "Ubi-90F7A": {
+  "bytes": 2804197,
+  "date": "2026-11-21",
+  "duration_s": 365,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.4
+ },
+ "Ubi-93546": {
+  "bytes": 4528684,
+  "date": "2026-11-21",
+  "duration_s": 362,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.7
+ },
+ "Ubi-96B8B": {
+  "bytes": 3362446,
+  "date": "2026-11-21",
+  "duration_s": 413,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 6.1
+ },
+ "Ubi-A3266": {
+  "bytes": 2917418,
+  "date": "2026-11-21",
+  "duration_s": 374,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.7
+ },
+ "Ubi-A77C8": {
+  "bytes": 2699761,
+  "date": "2026-11-21",
+  "duration_s": 392,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 16.2
+ },
+ "Ubi-AA711": {
+  "bytes": 4387542,
+  "date": "2026-11-21",
+  "duration_s": 322,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.3
+ },
+ "Ubi-AA761": {
+  "bytes": 4779656,
+  "date": "2026-11-21",
+  "duration_s": 342,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.7
+ },
+ "Ubi-AE681": {
+  "bytes": 1837928,
+  "date": "2026-11-21",
+  "duration_s": 361,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 8.8
+ },
+ "Ubi-BC2E3": {
+  "bytes": 3446361,
+  "date": "2026-11-21",
+  "duration_s": 364,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.1
+ },
+ "Ubi-BF690": {
+  "bytes": 1924375,
+  "date": "2026-11-21",
+  "duration_s": 350,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.1
+ },
+ "Ubi-C1B7C": {
+  "bytes": 2206226,
+  "date": "2026-11-21",
+  "duration_s": 360,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.2
+ },
+ "Ubi-C3B0B": {
+  "bytes": 2552282,
+  "date": "2026-11-21",
+  "duration_s": 349,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.1
+ },
+ "Ubi-C4558": {
+  "bytes": 2342638,
+  "date": "2026-11-21",
+  "duration_s": 348,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 10.3
+ },
+ "Ubi-C4DBA": {
+  "bytes": 1689948,
+  "date": "2026-11-21",
+  "duration_s": 369,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 9.3
+ },
+ "Ubi-C92B2": {
+  "bytes": 2563817,
+  "date": "2026-11-21",
+  "duration_s": 356,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.0
+ },
+ "Ubi-C92F9": {
+  "bytes": 3495909,
+  "date": "2026-11-21",
+  "duration_s": 341,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 20.0
+ },
+ "Ubi-CF03F": {
+  "bytes": 2237105,
+  "date": "2026-11-21",
+  "duration_s": 339,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 17.2
+ },
+ "Ubi-D0F2E": {
+  "bytes": 3431069,
+  "date": "2026-11-21",
+  "duration_s": 363,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 7.8
+ },
+ "Ubi-E698C": {
+  "bytes": 2928672,
+  "date": "2026-11-21",
+  "duration_s": 352,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.8
+ },
+ "Ubi-ED00A": {
+  "bytes": 2525790,
+  "date": "2026-11-21",
+  "duration_s": 364,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 22.8
+ },
+ "Ubi-EE9BC": {
+  "bytes": 2800047,
+  "date": "2026-11-21",
+  "duration_s": 330,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 14.1
+ },
+ "Ubi-F2159": {
+  "bytes": 4334650,
+  "date": "2026-11-21",
+  "duration_s": 274,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 12.6
+ },
+ "Ubi-F8880": {
+  "bytes": 3666452,
+  "date": "2026-11-21",
+  "duration_s": 436,
+  "format_id": "605",
+  "height": 360,
+  "ok": true,
+  "seconds": 13.2
+ }
+}
