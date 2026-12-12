@@ -85,8 +85,7 @@ chosen by the systems were not reviewed ([`reports/m3av/human_review_limits.md`]
   [`docs/v3/m3av_qa_test_deviation.md`](docs/v3/m3av_qa_test_deviation.md).
 
 Index of every experiment with its script and result: [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md). Every result, one per row:
-[`docs/report/all_results.csv`](docs/report/all_results.csv). Full chronological record of every
-experiment and decision: [`docs/v3/research_log.md`](docs/v3/research_log.md).
+[`docs/report/all_results.csv`](docs/report/all_results.csv).
 
 ## Framework
 
@@ -118,7 +117,7 @@ scripts/build_*.py      report builders (PDF/Excel are generated locally, not tr
 scripts/research/       dataset download, speech recognition, preparation
 configs/                hardware profiles (2B and 4B answer models) and measured costs
 reports/                result summaries (JSON/Markdown) per experiment
-docs/v3/                research plan, protocols, research log, results
+docs/v3/                protocols and results
 AI_STATEMENT/           statement on the use of AI tools
 tests/                  unit tests (`uv run pytest -q`)
 ```

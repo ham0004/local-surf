@@ -32,3 +32,5 @@ docs/report/*.xlsx
 
 # --- Local collaboration files (builder <-> auditor), never pushed ---
 collab/
+
+private/

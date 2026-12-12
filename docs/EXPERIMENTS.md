@@ -1,8 +1,7 @@
 # Experiments index
 
 Every experiment of the project in the order it was done: what it tested, how to rerun it, where the result
-is, and what it showed. Detailed numbers and every decision are in [`v3/research_log.md`](v3/research_log.md);
-every result, one per row, is in [`report/all_results.csv`](report/all_results.csv).
+is, and what it showed. Every result, one per row, is in [`report/all_results.csv`](report/all_results.csv).
 
 **Words used here**
 - **Answer model:** the frozen vision-language model that reads 4 pictures (and optional text) and picks an
